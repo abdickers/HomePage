@@ -47,6 +47,13 @@
         "content": {
           "lines": [
             {
+              "icon": "8032875",
+              "iconLabel": "Reward: A Stack of Snacks",
+              "iconUrl": "/achievement=63633/a-stack-of-snacks",
+              "name": "Ki'clak Snack Attack",
+              "url": "/quest=94967/kiclak-snack-attack"
+            },
+            {
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
@@ -64,11 +71,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1795849208,
-              "name": "Zul'Aman",
-              "startingUt": 1795820400
-            },
             {
               "endingUt": 1795878008,
               "name": "Eversong Woods",
@@ -113,6 +115,11 @@
               "endingUt": 1796108408,
               "name": "Eversong Woods",
               "startingUt": 1796079600
+            },
+            {
+              "endingUt": 1796137208,
+              "name": "Zul'Aman",
+              "startingUt": 1796108400
             }
           ],
           "icons": ""
@@ -191,29 +198,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1795840200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1795838400
-            },
-            {
-              "endingUt": 1795842000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1795840200
-            },
-            {
-              "endingUt": 1795843800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1795842000
-            },
-            {
-              "endingUt": 1795845600,
+              "endingUt": 1795872600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1795843800
+              "startingUt": 1795870800
             },
             {
-              "endingUt": 1795847400,
+              "endingUt": 1795874400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1795845600
+              "startingUt": 1795872600
+            },
+            {
+              "endingUt": 1795876200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1795874400
+            },
+            {
+              "endingUt": 1795878000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1795876200
+            },
+            {
+              "endingUt": 1795879800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1795878000
             }
           ],
           "icons": ""
@@ -254,8 +261,8 @@
         "content": {
           "lines": [
             {
-              "ending": "10 hr 59 min",
-              "endingShort": "10h",
+              "ending": "1 hr 42 min",
+              "endingShort": "1h",
               "endingUt": 1795878000,
               "icon": "inv_zone_voidstorm",
               "iconLabel": "Voidstorm",
@@ -264,8 +271,8 @@
               "url": "/zone=16592/sunkiller-sanctum"
             },
             {
-              "ending": "10 hr 59 min",
-              "endingShort": "10h",
+              "ending": "1 hr 42 min",
+              "endingShort": "1h",
               "endingUt": 1795878000,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
@@ -274,8 +281,8 @@
               "url": "/zone=16642/the-darkway"
             },
             {
-              "ending": "10 hr 59 min",
-              "endingShort": "10h",
+              "ending": "1 hr 42 min",
+              "endingShort": "1h",
               "endingUt": 1795878000,
               "icon": "inv_achievement_zone_zulaman1",
               "iconLabel": "Zul'Aman",
@@ -370,7 +377,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-11-28T04:00:26.149739+00:00"
+    "updated": "2026-11-28T13:17:48.200102+00:00"
   },
   "forever": {
     "events": [
