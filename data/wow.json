@@ -86,11 +86,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796022008,
-              "name": "Harandar",
-              "startingUt": 1795993200
-            },
-            {
               "endingUt": 1796050808,
               "name": "Eversong Woods",
               "startingUt": 1796022000
@@ -134,6 +129,11 @@
               "endingUt": 1796281208,
               "name": "Harandar",
               "startingUt": 1796252400
+            },
+            {
+              "endingUt": 1796310008,
+              "name": "Zul'Aman",
+              "startingUt": 1796281200
             }
           ],
           "icons": ""
@@ -212,29 +212,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796004000,
+              "endingUt": 1796040000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1796002200
+              "startingUt": 1796038200
             },
             {
-              "endingUt": 1796005800,
+              "endingUt": 1796041800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1796004000
+              "startingUt": 1796040000
             },
             {
-              "endingUt": 1796007600,
+              "endingUt": 1796043600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1796005800
+              "startingUt": 1796041800
             },
             {
-              "endingUt": 1796009400,
+              "endingUt": 1796045400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1796007600
+              "startingUt": 1796043600
             },
             {
-              "endingUt": 1796011200,
+              "endingUt": 1796047200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796009400
+              "startingUt": 1796045400
             }
           ],
           "icons": ""
@@ -275,8 +275,8 @@
         "content": {
           "lines": [
             {
-              "ending": "13 hr 1 min",
-              "endingShort": "13h",
+              "ending": "3 hr 5 min",
+              "endingShort": "3h",
               "endingUt": 1796050800,
               "icon": "inv_zone_voidstorm",
               "iconLabel": "Voidstorm",
@@ -285,8 +285,8 @@
               "url": "/zone=16592/sunkiller-sanctum"
             },
             {
-              "ending": "13 hr 1 min",
-              "endingShort": "13h",
+              "ending": "3 hr 5 min",
+              "endingShort": "3h",
               "endingUt": 1796050800,
               "icon": "inv_achievement_zone_harandar",
               "iconLabel": "Harandar",
@@ -375,7 +375,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-11-30T02:02:34.534485+00:00"
+    "updated": "2026-11-30T11:54:54.290427+00:00"
   },
   "forever": {
     "events": [
