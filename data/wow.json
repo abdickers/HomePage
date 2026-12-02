@@ -3,7 +3,32 @@
     "groups": [
       {
         "content": {
-          "lines": [],
+          "lines": [
+            {
+              "icon": "achievement_boss_archaedas",
+              "name": "Tyrannical",
+              "side": "both",
+              "url": "/affix=9/tyrannical"
+            },
+            {
+              "icon": "ability_toughness",
+              "name": "Fortified",
+              "side": "both",
+              "url": "/affix=10/fortified"
+            },
+            {
+              "icon": "inv_nullstone_cosmicvoid",
+              "name": "Xal'atath's Bargain: Ascendant",
+              "side": "both",
+              "url": "/affix=148/xalataths-bargain-ascendant"
+            },
+            {
+              "icon": "ability_racial_chillofnight",
+              "name": "Xal'atath's Guile",
+              "side": "both",
+              "url": "/affix=147/xalataths-guile"
+            }
+          ],
           "icons": "large"
         },
         "id": "mythicaffix",
@@ -34,21 +59,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796166008,
-              "name": "Harandar",
-              "startingUt": 1796137200
-            },
-            {
-              "endingUt": 1796194808,
-              "name": "Eversong Woods",
-              "startingUt": 1796166000
-            },
-            {
-              "endingUt": 1796223608,
-              "name": "Harandar",
-              "startingUt": 1796194800
-            },
-            {
               "endingUt": 1796252408,
               "name": "Zul'Aman",
               "startingUt": 1796223600
@@ -77,6 +87,26 @@
               "endingUt": 1796396408,
               "name": "Eversong Woods",
               "startingUt": 1796367600
+            },
+            {
+              "endingUt": 1796425208,
+              "name": "Zul'Aman",
+              "startingUt": 1796396400
+            },
+            {
+              "endingUt": 1796454008,
+              "name": "Harandar",
+              "startingUt": 1796425200
+            },
+            {
+              "endingUt": 1796482808,
+              "name": "Eversong Woods",
+              "startingUt": 1796454000
+            },
+            {
+              "endingUt": 1796511608,
+              "name": "Zul'Aman",
+              "startingUt": 1796482800
             }
           ],
           "icons": ""
@@ -155,29 +185,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796162400,
+              "endingUt": 1796234400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1796160600
+              "startingUt": 1796232600
             },
             {
-              "endingUt": 1796164200,
+              "endingUt": 1796236200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796162400
+              "startingUt": 1796234400
             },
             {
-              "endingUt": 1796166000,
+              "endingUt": 1796238000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1796164200
+              "startingUt": 1796236200
             },
             {
-              "endingUt": 1796167800,
+              "endingUt": 1796239800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1796166000
+              "startingUt": 1796238000
             },
             {
-              "endingUt": 1796169600,
+              "endingUt": 1796241600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1796167800
+              "startingUt": 1796239800
             }
           ],
           "icons": ""
@@ -218,15 +248,15 @@
         "content": {
           "lines": [
             {
-              "ending": "17 hr 23 min",
-              "endingShort": "17h",
-              "endingUt": 1796223600,
+              "ending": "21 hr 22 min",
+              "endingShort": "21h",
+              "endingUt": 1796310000,
               "name": "Active"
             },
             {
-              "ending": "17 hr 23 min",
-              "endingShort": "17h",
-              "endingUt": 1796223600,
+              "ending": "21 hr 22 min",
+              "endingShort": "21h",
+              "endingUt": 1796310000,
               "name": "Active"
             }
           ],
@@ -294,7 +324,13 @@
       },
       {
         "content": {
-          "lines": [],
+          "lines": [
+            {
+              "name": "Cragpine",
+              "side": "both",
+              "url": "/quest=92123/cragpine"
+            }
+          ],
           "icons": ""
         },
         "id": "epiceliteworldmn",
@@ -322,7 +358,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-01T21:37:01.180495+00:00"
+    "updated": "2026-12-02T17:38:06.035674+00:00"
   },
   "forever": {
     "events": [
