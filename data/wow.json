@@ -44,8 +44,22 @@
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
+              "name": "Special Assignment: Ours Once More!",
+              "url": "/quest=91796/special-assignment-ours-once-more"
+            },
+            {
+              "icon": "inv_misc_treasurechest05b",
+              "iconLabel": "Reward: Fabled Adventurer's Cache",
+              "iconUrl": "/item=264274/fabled-adventurers-cache",
               "name": "Special Assignment: The Grand Magister's Drink",
               "url": "/quest=92145/special-assignment-the-grand-magisters-drink"
+            },
+            {
+              "icon": "inv_misc_treasurechest05b",
+              "iconLabel": "Reward: Fabled Adventurer's Cache",
+              "iconUrl": "/item=264274/fabled-adventurers-cache",
+              "name": "Special Assignment: Wraith Wrath",
+              "url": "/quest=95918/special-assignment-wraith-wrath"
             }
           ],
           "icons": ""
@@ -58,21 +72,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1796252408,
-              "name": "Zul'Aman",
-              "startingUt": 1796223600
-            },
-            {
-              "endingUt": 1796281208,
-              "name": "Harandar",
-              "startingUt": 1796252400
-            },
-            {
-              "endingUt": 1796310008,
-              "name": "Zul'Aman",
-              "startingUt": 1796281200
-            },
             {
               "endingUt": 1796338808,
               "name": "Eversong Woods",
@@ -107,6 +106,21 @@
               "endingUt": 1796511608,
               "name": "Zul'Aman",
               "startingUt": 1796482800
+            },
+            {
+              "endingUt": 1796540408,
+              "name": "Eversong Woods",
+              "startingUt": 1796511600
+            },
+            {
+              "endingUt": 1796569208,
+              "name": "Zul'Aman",
+              "startingUt": 1796540400
+            },
+            {
+              "endingUt": 1796598008,
+              "name": "Harandar",
+              "startingUt": 1796569200
             }
           ],
           "icons": ""
@@ -185,29 +199,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796234400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1796232600
-            },
-            {
-              "endingUt": 1796236200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796234400
-            },
-            {
-              "endingUt": 1796238000,
+              "endingUt": 1796328000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1796236200
+              "startingUt": 1796326200
             },
             {
-              "endingUt": 1796239800,
+              "endingUt": 1796329800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1796238000
+              "startingUt": 1796328000
             },
             {
-              "endingUt": 1796241600,
+              "endingUt": 1796331600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1796239800
+              "startingUt": 1796329800
+            },
+            {
+              "endingUt": 1796333400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1796331600
+            },
+            {
+              "endingUt": 1796335200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1796333400
             }
           ],
           "icons": ""
@@ -248,15 +262,19 @@
         "content": {
           "lines": [
             {
-              "ending": "21 hr 22 min",
-              "endingShort": "21h",
-              "endingUt": 1796310000,
-              "name": "Active"
+              "ending": "19 hr 16 min",
+              "endingShort": "19h",
+              "endingUt": 1796396400,
+              "icon": "inv_achievement_sanktumoflight",
+              "iconLabel": "Silvermoon City",
+              "iconUrl": "/zone=15969/silvermoon-city",
+              "name": "Silvermoon City: Collegiate Calamity",
+              "url": "/zone=16545/collegiate-calamity"
             },
             {
-              "ending": "21 hr 22 min",
-              "endingShort": "21h",
-              "endingUt": 1796310000,
+              "ending": "19 hr 16 min",
+              "endingShort": "19h",
+              "endingUt": 1796396400,
               "name": "Active"
             }
           ],
@@ -358,7 +376,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-02T17:38:06.035674+00:00"
+    "updated": "2026-12-03T19:43:34.594452+00:00"
   },
   "forever": {
     "events": [
