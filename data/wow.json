@@ -47,18 +47,18 @@
         "content": {
           "lines": [
             {
-              "icon": "inv_misc_treasurechest05b",
-              "iconLabel": "Reward: Fabled Adventurer's Cache",
-              "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: Ours Once More!",
-              "url": "/quest=91796/special-assignment-ours-once-more"
+              "icon": "8032875",
+              "iconLabel": "Reward: A Stack of Snacks",
+              "iconUrl": "/achievement=63633/a-stack-of-snacks",
+              "name": "Ki'clak Snack Attack",
+              "url": "/quest=94967/kiclak-snack-attack"
             },
             {
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: The Grand Magister's Drink",
-              "url": "/quest=92145/special-assignment-the-grand-magisters-drink"
+              "name": "Special Assignment: Ours Once More!",
+              "url": "/quest=91796/special-assignment-ours-once-more"
             },
             {
               "icon": "inv_misc_treasurechest05b",
@@ -78,11 +78,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1796454008,
-              "name": "Harandar",
-              "startingUt": 1796425200
-            },
             {
               "endingUt": 1796482808,
               "name": "Eversong Woods",
@@ -127,6 +122,11 @@
               "endingUt": 1796713208,
               "name": "Harandar",
               "startingUt": 1796684400
+            },
+            {
+              "endingUt": 1796742008,
+              "name": "Zul'Aman",
+              "startingUt": 1796713200
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796436000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1796434200
-            },
-            {
-              "endingUt": 1796437800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1796436000
-            },
-            {
-              "endingUt": 1796439600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1796437800
-            },
-            {
-              "endingUt": 1796441400,
+              "endingUt": 1796468400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1796439600
+              "startingUt": 1796466600
             },
             {
-              "endingUt": 1796443200,
+              "endingUt": 1796470200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796441400
+              "startingUt": 1796468400
+            },
+            {
+              "endingUt": 1796472000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1796470200
+            },
+            {
+              "endingUt": 1796473800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1796472000
+            },
+            {
+              "endingUt": 1796475600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1796473800
             }
           ],
           "icons": ""
@@ -268,16 +268,24 @@
         "content": {
           "lines": [
             {
-              "ending": "13 hr 3 min",
-              "endingShort": "13h",
+              "ending": "4 hr 4 min",
+              "endingShort": "4h",
               "endingUt": 1796482800,
-              "name": "Active"
+              "icon": "inv_zone_voidstorm",
+              "iconLabel": "Voidstorm",
+              "iconUrl": "/zone=15458/voidstorm",
+              "name": "Voidstorm: Shadowguard Point",
+              "url": "/zone=16549/shadowguard-point"
             },
             {
-              "ending": "13 hr 3 min",
-              "endingShort": "13h",
+              "ending": "4 hr 4 min",
+              "endingShort": "4h",
               "endingUt": 1796482800,
-              "name": "Active"
+              "icon": "inv_achievement_zone_harandar",
+              "iconLabel": "Harandar",
+              "iconUrl": "/zone=15355/harandar",
+              "name": "Harandar: The Grudge Pit",
+              "url": "/zone=16548/the-grudge-pit"
             }
           ],
           "icons": ""
@@ -378,7 +386,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-05T01:56:12.774787+00:00"
+    "updated": "2026-12-05T10:55:55.342066+00:00"
   },
   "forever": {
     "events": [
