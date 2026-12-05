@@ -79,11 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796482808,
-              "name": "Eversong Woods",
-              "startingUt": 1796454000
-            },
-            {
               "endingUt": 1796511608,
               "name": "Zul'Aman",
               "startingUt": 1796482800
@@ -127,6 +122,11 @@
               "endingUt": 1796742008,
               "name": "Zul'Aman",
               "startingUt": 1796713200
+            },
+            {
+              "endingUt": 1796770808,
+              "name": "Eversong Woods",
+              "startingUt": 1796742000
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796468400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1796466600
-            },
-            {
-              "endingUt": 1796470200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796468400
-            },
-            {
-              "endingUt": 1796472000,
+              "endingUt": 1796499000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1796470200
+              "startingUt": 1796497200
             },
             {
-              "endingUt": 1796473800,
+              "endingUt": 1796500800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1796472000
+              "startingUt": 1796499000
             },
             {
-              "endingUt": 1796475600,
+              "endingUt": 1796502600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1796473800
+              "startingUt": 1796500800
+            },
+            {
+              "endingUt": 1796504400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1796502600
+            },
+            {
+              "endingUt": 1796506200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1796504400
             }
           ],
           "icons": ""
@@ -268,24 +268,16 @@
         "content": {
           "lines": [
             {
-              "ending": "4 hr 4 min",
-              "endingShort": "4h",
-              "endingUt": 1796482800,
-              "icon": "inv_zone_voidstorm",
-              "iconLabel": "Voidstorm",
-              "iconUrl": "/zone=15458/voidstorm",
-              "name": "Voidstorm: Shadowguard Point",
-              "url": "/zone=16549/shadowguard-point"
+              "ending": "19 hr 35 min",
+              "endingShort": "19h",
+              "endingUt": 1796569200,
+              "name": "Active"
             },
             {
-              "ending": "4 hr 4 min",
-              "endingShort": "4h",
-              "endingUt": 1796482800,
-              "icon": "inv_achievement_zone_harandar",
-              "iconLabel": "Harandar",
-              "iconUrl": "/zone=15355/harandar",
-              "name": "Harandar: The Grudge Pit",
-              "url": "/zone=16548/the-grudge-pit"
+              "ending": "19 hr 35 min",
+              "endingShort": "19h",
+              "endingUt": 1796569200,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -386,7 +378,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-05T10:55:55.342066+00:00"
+    "updated": "2026-12-05T19:25:02.157426+00:00"
   },
   "forever": {
     "events": [
