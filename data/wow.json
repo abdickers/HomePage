@@ -79,11 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796511608,
-              "name": "Zul'Aman",
-              "startingUt": 1796482800
-            },
-            {
               "endingUt": 1796540408,
               "name": "Eversong Woods",
               "startingUt": 1796511600
@@ -127,6 +122,11 @@
               "endingUt": 1796770808,
               "name": "Eversong Woods",
               "startingUt": 1796742000
+            },
+            {
+              "endingUt": 1796799608,
+              "name": "Zul'Aman",
+              "startingUt": 1796770800
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796499000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1796497200
-            },
-            {
-              "endingUt": 1796500800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1796499000
-            },
-            {
-              "endingUt": 1796502600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1796500800
-            },
-            {
-              "endingUt": 1796504400,
+              "endingUt": 1796522400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1796502600
+              "startingUt": 1796520600
             },
             {
-              "endingUt": 1796506200,
+              "endingUt": 1796524200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796504400
+              "startingUt": 1796522400
+            },
+            {
+              "endingUt": 1796526000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1796524200
+            },
+            {
+              "endingUt": 1796527800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1796526000
+            },
+            {
+              "endingUt": 1796529600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1796527800
             }
           ],
           "icons": ""
@@ -268,14 +268,18 @@
         "content": {
           "lines": [
             {
-              "ending": "19 hr 35 min",
-              "endingShort": "19h",
+              "ending": "13 hr 12 min",
+              "endingShort": "13h",
               "endingUt": 1796569200,
-              "name": "Active"
+              "icon": "inv_achievement_zone_zulaman1",
+              "iconLabel": "Zul'Aman",
+              "iconUrl": "/zone=15947/zulaman",
+              "name": "Zul'Aman: Atal'Aman",
+              "url": "/zone=16556/atalaman"
             },
             {
-              "ending": "19 hr 35 min",
-              "endingShort": "19h",
+              "ending": "13 hr 12 min",
+              "endingShort": "13h",
               "endingUt": 1796569200,
               "name": "Active"
             }
@@ -293,6 +297,12 @@
       {
         "content": {
           "lines": [
+            {
+              "icon": "calendar_darkmoonfaireelwynnstart",
+              "name": "Darkmoon Faire",
+              "side": "both",
+              "url": "/guide/world-events/recurring/darkmoon-faire-guide"
+            },
             {
               "icon": "calendar_weekendbattlegroundsstart",
               "name": "Battleground Bonus Event",
@@ -378,7 +388,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-05T19:25:02.157426+00:00"
+    "updated": "2026-12-06T01:47:31.675797+00:00"
   },
   "forever": {
     "events": [
