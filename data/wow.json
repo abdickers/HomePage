@@ -79,11 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796540408,
-              "name": "Eversong Woods",
-              "startingUt": 1796511600
-            },
-            {
               "endingUt": 1796569208,
               "name": "Zul'Aman",
               "startingUt": 1796540400
@@ -127,6 +122,11 @@
               "endingUt": 1796799608,
               "name": "Zul'Aman",
               "startingUt": 1796770800
+            },
+            {
+              "endingUt": 1796828408,
+              "name": "Harandar",
+              "startingUt": 1796799600
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796522400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1796520600
-            },
-            {
-              "endingUt": 1796524200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796522400
-            },
-            {
-              "endingUt": 1796526000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1796524200
-            },
-            {
-              "endingUt": 1796527800,
+              "endingUt": 1796554800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1796526000
+              "startingUt": 1796553000
             },
             {
-              "endingUt": 1796529600,
+              "endingUt": 1796556600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1796527800
+              "startingUt": 1796554800
+            },
+            {
+              "endingUt": 1796558400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1796556600
+            },
+            {
+              "endingUt": 1796560200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1796558400
+            },
+            {
+              "endingUt": 1796562000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1796560200
             }
           ],
           "icons": ""
@@ -268,20 +268,24 @@
         "content": {
           "lines": [
             {
-              "ending": "13 hr 12 min",
-              "endingShort": "13h",
+              "ending": "4 hr 23 min",
+              "endingShort": "4h",
+              "endingUt": 1796569200,
+              "icon": "inv_achievement_sanktumoflight",
+              "iconLabel": "Eversong Woods",
+              "iconUrl": "/zone=15968/eversong-woods",
+              "name": "Eversong Woods: The Shadow Enclave",
+              "url": "/zone=16594/the-shadow-enclave"
+            },
+            {
+              "ending": "4 hr 23 min",
+              "endingShort": "4h",
               "endingUt": 1796569200,
               "icon": "inv_achievement_zone_zulaman1",
               "iconLabel": "Zul'Aman",
               "iconUrl": "/zone=15947/zulaman",
               "name": "Zul'Aman: Atal'Aman",
               "url": "/zone=16556/atalaman"
-            },
-            {
-              "ending": "13 hr 12 min",
-              "endingShort": "13h",
-              "endingUt": 1796569200,
-              "name": "Active"
             }
           ],
           "icons": ""
@@ -388,7 +392,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-06T01:47:31.675797+00:00"
+    "updated": "2026-12-06T10:36:41.024286+00:00"
   },
   "forever": {
     "events": [
