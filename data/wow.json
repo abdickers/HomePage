@@ -64,6 +64,13 @@
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
+              "name": "Special Assignment: Precision Excision",
+              "url": "/quest=93438/special-assignment-precision-excision"
+            },
+            {
+              "icon": "inv_misc_treasurechest05b",
+              "iconLabel": "Reward: Fabled Adventurer's Cache",
+              "iconUrl": "/item=264274/fabled-adventurers-cache",
               "name": "Special Assignment: Wraith Wrath",
               "url": "/quest=95918/special-assignment-wraith-wrath"
             }
@@ -78,11 +85,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1796626808,
-              "name": "Zul'Aman",
-              "startingUt": 1796598000
-            },
             {
               "endingUt": 1796655608,
               "name": "Harandar",
@@ -127,6 +129,11 @@
               "endingUt": 1796886008,
               "name": "Zul'Aman",
               "startingUt": 1796857200
+            },
+            {
+              "endingUt": 1796914808,
+              "name": "Harandar",
+              "startingUt": 1796886000
             }
           ],
           "icons": ""
@@ -205,29 +212,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796608800,
+              "endingUt": 1796644800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1796607000
+              "startingUt": 1796643000
             },
             {
-              "endingUt": 1796610600,
+              "endingUt": 1796646600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1796608800
+              "startingUt": 1796644800
             },
             {
-              "endingUt": 1796612400,
+              "endingUt": 1796648400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1796610600
+              "startingUt": 1796646600
             },
             {
-              "endingUt": 1796614200,
+              "endingUt": 1796650200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796612400
+              "startingUt": 1796648400
             },
             {
-              "endingUt": 1796616000,
+              "endingUt": 1796652000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1796614200
+              "startingUt": 1796650200
             }
           ],
           "icons": ""
@@ -268,20 +275,24 @@
         "content": {
           "lines": [
             {
-              "ending": "13 hr 3 min",
-              "endingShort": "13h",
+              "ending": "3 hr 12 min",
+              "endingShort": "3h",
+              "endingUt": 1796655600,
+              "icon": "inv_achievement_zone_harandar",
+              "iconLabel": "Harandar",
+              "iconUrl": "/zone=15355/harandar",
+              "name": "Harandar: The Grudge Pit",
+              "url": "/zone=16548/the-grudge-pit"
+            },
+            {
+              "ending": "3 hr 12 min",
+              "endingShort": "3h",
               "endingUt": 1796655600,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
               "iconUrl": "/zone=15969/silvermoon-city",
               "name": "Silvermoon City: The Darkway",
               "url": "/zone=16642/the-darkway"
-            },
-            {
-              "ending": "13 hr 3 min",
-              "endingShort": "13h",
-              "endingUt": 1796655600,
-              "name": "Active"
             }
           ],
           "icons": ""
@@ -320,6 +331,12 @@
               "name": "WoW's Anniversary",
               "side": "both",
               "url": "/guide/world-of-warcraft-anniversary-event-guide"
+            },
+            {
+              "icon": "calendar_wanderersfestival",
+              "name": "Wanderer's Festival",
+              "side": "both",
+              "url": "/event=1052/wanderers-festival"
             },
             {
               "icon": "calendar_brawl",
@@ -388,7 +405,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-07T01:56:38.428159+00:00"
+    "updated": "2026-12-07T11:47:45.181496+00:00"
   },
   "forever": {
     "events": [
