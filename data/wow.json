@@ -3,38 +3,7 @@
     "groups": [
       {
         "content": {
-          "lines": [
-            {
-              "icon": "ability_evoker_bronze_01",
-              "name": "Lindormi's Guidance",
-              "side": "both",
-              "url": "/affix=165/lindormis-guidance"
-            },
-            {
-              "icon": "inv_nullstone_cosmicvoid",
-              "name": "Xal'atath's Bargain: Ascendant",
-              "side": "both",
-              "url": "/affix=148/xalataths-bargain-ascendant"
-            },
-            {
-              "icon": "achievement_boss_archaedas",
-              "name": "Tyrannical",
-              "side": "both",
-              "url": "/affix=9/tyrannical"
-            },
-            {
-              "icon": "ability_toughness",
-              "name": "Fortified",
-              "side": "both",
-              "url": "/affix=10/fortified"
-            },
-            {
-              "icon": "ability_racial_chillofnight",
-              "name": "Xal'atath's Guile",
-              "side": "both",
-              "url": "/affix=147/xalataths-guile"
-            }
-          ],
+          "lines": [],
           "icons": "large"
         },
         "id": "mythicaffix",
@@ -47,32 +16,11 @@
         "content": {
           "lines": [
             {
-              "icon": "8032875",
-              "iconLabel": "Reward: A Stack of Snacks",
-              "iconUrl": "/achievement=63633/a-stack-of-snacks",
-              "name": "Ki'clak Snack Attack",
-              "url": "/quest=94967/kiclak-snack-attack"
-            },
-            {
-              "icon": "inv_misc_treasurechest05b",
-              "iconLabel": "Reward: Fabled Adventurer's Cache",
-              "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: Ours Once More!",
-              "url": "/quest=91796/special-assignment-ours-once-more"
-            },
-            {
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
               "name": "Special Assignment: Precision Excision",
               "url": "/quest=93438/special-assignment-precision-excision"
-            },
-            {
-              "icon": "inv_misc_treasurechest05b",
-              "iconLabel": "Reward: Fabled Adventurer's Cache",
-              "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: Wraith Wrath",
-              "url": "/quest=95918/special-assignment-wraith-wrath"
             }
           ],
           "icons": ""
@@ -85,16 +33,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1796742008,
-              "name": "Zul'Aman",
-              "startingUt": 1796713200
-            },
-            {
-              "endingUt": 1796770808,
-              "name": "Eversong Woods",
-              "startingUt": 1796742000
-            },
             {
               "endingUt": 1796799608,
               "name": "Zul'Aman",
@@ -134,6 +72,16 @@
               "endingUt": 1797001208,
               "name": "Zul'Aman",
               "startingUt": 1796972400
+            },
+            {
+              "endingUt": 1797030008,
+              "name": "Eversong Woods",
+              "startingUt": 1797001200
+            },
+            {
+              "endingUt": 1797058808,
+              "name": "Zul'Aman",
+              "startingUt": 1797030000
             }
           ],
           "icons": ""
@@ -148,8 +96,8 @@
         "content": {
           "lines": [
             {
-              "name": "Naigtal",
-              "url": "/zone=16943/naigtal"
+              "name": "Val",
+              "url": "/zone=16900/val"
             }
           ],
           "icons": ""
@@ -164,8 +112,8 @@
         "content": {
           "lines": [
             {
-              "name": "Eversong Woods",
-              "url": "/zone=15968/eversong-woods"
+              "name": "Zul'Aman",
+              "url": "/zone=15947/zulaman"
             }
           ],
           "icons": ""
@@ -180,8 +128,8 @@
         "content": {
           "lines": [
             {
-              "name": "Zul'Aman",
-              "url": "/zone=15947/zulaman"
+              "name": "Eversong Woods",
+              "url": "/zone=15968/eversong-woods"
             }
           ],
           "icons": ""
@@ -196,8 +144,8 @@
         "content": {
           "lines": [
             {
-              "name": "Eversong Woods",
-              "url": "/zone=15968/eversong-woods"
+              "name": "Zul'Aman",
+              "url": "/zone=15947/zulaman"
             }
           ],
           "icons": ""
@@ -212,29 +160,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796736600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1796734800
-            },
-            {
-              "endingUt": 1796738400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1796736600
-            },
-            {
-              "endingUt": 1796740200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796738400
-            },
-            {
-              "endingUt": 1796742000,
+              "endingUt": 1796778000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1796740200
+              "startingUt": 1796776200
             },
             {
-              "endingUt": 1796743800,
+              "endingUt": 1796779800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1796742000
+              "startingUt": 1796778000
+            },
+            {
+              "endingUt": 1796781600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1796779800
+            },
+            {
+              "endingUt": 1796783400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1796781600
+            },
+            {
+              "endingUt": 1796785200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1796783400
             }
           ],
           "icons": ""
@@ -275,34 +223,20 @@
         "content": {
           "lines": [
             {
-              "ending": "1 hr 30 min",
-              "endingShort": "1h",
-              "endingUt": 1796742000,
-              "icon": "inv_zone_voidstorm",
-              "iconLabel": "Voidstorm",
-              "iconUrl": "/zone=15458/voidstorm",
-              "name": "Voidstorm: Sunkiller Sanctum",
-              "url": "/zone=16592/sunkiller-sanctum"
-            },
-            {
-              "ending": "1 hr 30 min",
-              "endingShort": "1h",
-              "endingUt": 1796742000,
+              "ending": "14 hr 8 min",
+              "endingShort": "14h",
+              "endingUt": 1796828400,
               "icon": "inv_achievement_sanktumoflight",
-              "iconLabel": "Eversong Woods",
-              "iconUrl": "/zone=15968/eversong-woods",
-              "name": "Eversong Woods: The Shadow Enclave",
-              "url": "/zone=16594/the-shadow-enclave"
+              "iconLabel": "Silvermoon City",
+              "iconUrl": "/zone=15969/silvermoon-city",
+              "name": "Silvermoon City: Collegiate Calamity",
+              "url": "/zone=16545/collegiate-calamity"
             },
             {
-              "ending": "1 hr 30 min",
-              "endingShort": "1h",
-              "endingUt": 1796742000,
-              "icon": "inv_achievement_zone_zulaman1",
-              "iconLabel": "Zul'Aman",
-              "iconUrl": "/zone=15947/zulaman",
-              "name": "Zul'Aman: Atal'Aman",
-              "url": "/zone=16556/atalaman"
+              "ending": "14 hr 8 min",
+              "endingShort": "14h",
+              "endingUt": 1796828400,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -325,22 +259,10 @@
               "url": "/guide/world-events/recurring/darkmoon-faire-guide"
             },
             {
-              "icon": "calendar_anniversarystart",
-              "name": "WoW's Anniversary",
-              "side": "both",
-              "url": "/guide/world-of-warcraft-anniversary-event-guide"
-            },
-            {
               "icon": "calendar_brawl",
               "name": "PvP Brawl: Packed House",
               "side": "both",
               "url": "/event=667/pvp-brawl-packed-house"
-            },
-            {
-              "icon": "calendar_brawl",
-              "name": "PvP Brawl: Classic Ashran",
-              "side": "both",
-              "url": "/event=1120/pvp-brawl-classic-ashran"
             },
             {
               "icon": "calendar_turbulenttimewaysstart",
@@ -353,12 +275,6 @@
               "name": "Timewalking Dungeon Event",
               "side": "both",
               "url": "/event=1703/timewalking-dungeon-event"
-            },
-            {
-              "icon": "calendar_20thanniversarystart",
-              "name": "WoW's 22nd Anniversary",
-              "side": "both",
-              "url": "/event=1808/wows-22nd-anniversary"
             }
           ],
           "icons": ""
@@ -371,9 +287,9 @@
         "content": {
           "lines": [
             {
-              "name": "Cragpine",
+              "name": "Thorm'belan",
               "side": "both",
-              "url": "/quest=92123/cragpine"
+              "url": "/quest=92034/thormbelan"
             }
           ],
           "icons": ""
@@ -403,7 +319,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-08T13:29:49.397123+00:00"
+    "updated": "2026-12-09T00:51:46.757992+00:00"
   },
   "forever": {
     "events": [
