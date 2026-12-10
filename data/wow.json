@@ -5,6 +5,12 @@
         "content": {
           "lines": [
             {
+              "icon": "ability_evoker_bronze_01",
+              "name": "Lindormi's Guidance",
+              "side": "both",
+              "url": "/affix=165/lindormis-guidance"
+            },
+            {
               "icon": "ability_toughness",
               "name": "Fortified",
               "side": "both",
@@ -66,16 +72,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796886008,
-              "name": "Zul'Aman",
-              "startingUt": 1796857200
-            },
-            {
-              "endingUt": 1796914808,
-              "name": "Harandar",
-              "startingUt": 1796886000
-            },
-            {
               "endingUt": 1796943608,
               "name": "Eversong Woods",
               "startingUt": 1796914800
@@ -114,6 +110,16 @@
               "endingUt": 1797145208,
               "name": "Zul'Aman",
               "startingUt": 1797116400
+            },
+            {
+              "endingUt": 1797174008,
+              "name": "Eversong Woods",
+              "startingUt": 1797145200
+            },
+            {
+              "endingUt": 1797202808,
+              "name": "Harandar",
+              "startingUt": 1797174000
             }
           ],
           "icons": ""
@@ -192,29 +198,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796877000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1796875200
-            },
-            {
-              "endingUt": 1796878800,
+              "endingUt": 1796932800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1796877000
+              "startingUt": 1796931000
             },
             {
-              "endingUt": 1796880600,
+              "endingUt": 1796934600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1796878800
+              "startingUt": 1796932800
             },
             {
-              "endingUt": 1796882400,
+              "endingUt": 1796936400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1796880600
+              "startingUt": 1796934600
             },
             {
-              "endingUt": 1796884200,
+              "endingUt": 1796938200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796882400
+              "startingUt": 1796936400
+            },
+            {
+              "endingUt": 1796940000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1796938200
             }
           ],
           "icons": ""
@@ -255,24 +261,20 @@
         "content": {
           "lines": [
             {
-              "ending": "10 hr 40 min",
-              "endingShort": "10h",
-              "endingUt": 1796914800,
+              "ending": "19 hr 4 min",
+              "endingShort": "19h",
+              "endingUt": 1797001200,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
               "iconUrl": "/zone=15969/silvermoon-city",
-              "name": "Silvermoon City: The Darkway",
-              "url": "/zone=16642/the-darkway"
+              "name": "Silvermoon City: Collegiate Calamity",
+              "url": "/zone=16545/collegiate-calamity"
             },
             {
-              "ending": "10 hr 40 min",
-              "endingShort": "10h",
-              "endingUt": 1796914800,
-              "icon": "inv_achievement_zone_zulaman1",
-              "iconLabel": "Zul'Aman",
-              "iconUrl": "/zone=15947/zulaman",
-              "name": "Zul'Aman: Atal'Aman",
-              "url": "/zone=16556/atalaman"
+              "ending": "19 hr 4 min",
+              "endingShort": "19h",
+              "endingUt": 1797001200,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -355,7 +357,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-10T04:19:25.133314+00:00"
+    "updated": "2026-12-10T19:55:31.670953+00:00"
   },
   "forever": {
     "events": [
