@@ -44,6 +44,13 @@
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
+              "name": "Special Assignment: What Remains of a Temple Broken",
+              "url": "/quest=91390/special-assignment-what-remains-of-a-temple-broken"
+            },
+            {
+              "icon": "inv_misc_treasurechest05b",
+              "iconLabel": "Reward: Fabled Adventurer's Cache",
+              "iconUrl": "/item=264274/fabled-adventurers-cache",
               "name": "Special Assignment: Precision Excision",
               "url": "/quest=93438/special-assignment-precision-excision"
             }
@@ -58,16 +65,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1796828408,
-              "name": "Harandar",
-              "startingUt": 1796799600
-            },
-            {
-              "endingUt": 1796857208,
-              "name": "Eversong Woods",
-              "startingUt": 1796828400
-            },
             {
               "endingUt": 1796886008,
               "name": "Zul'Aman",
@@ -107,6 +104,16 @@
               "endingUt": 1797087608,
               "name": "Eversong Woods",
               "startingUt": 1797058800
+            },
+            {
+              "endingUt": 1797116408,
+              "name": "Harandar",
+              "startingUt": 1797087600
+            },
+            {
+              "endingUt": 1797145208,
+              "name": "Zul'Aman",
+              "startingUt": 1797116400
             }
           ],
           "icons": ""
@@ -185,29 +192,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1796821200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1796819400
-            },
-            {
-              "endingUt": 1796823000,
+              "endingUt": 1796877000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1796821200
+              "startingUt": 1796875200
             },
             {
-              "endingUt": 1796824800,
+              "endingUt": 1796878800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1796823000
+              "startingUt": 1796877000
             },
             {
-              "endingUt": 1796826600,
+              "endingUt": 1796880600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1796824800
+              "startingUt": 1796878800
             },
             {
-              "endingUt": 1796828400,
+              "endingUt": 1796882400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1796826600
+              "startingUt": 1796880600
+            },
+            {
+              "endingUt": 1796884200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1796882400
             }
           ],
           "icons": ""
@@ -248,24 +255,24 @@
         "content": {
           "lines": [
             {
-              "ending": "2 hr 2 min",
-              "endingShort": "2h",
-              "endingUt": 1796828400,
+              "ending": "10 hr 40 min",
+              "endingShort": "10h",
+              "endingUt": 1796914800,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
               "iconUrl": "/zone=15969/silvermoon-city",
-              "name": "Silvermoon City: Collegiate Calamity",
-              "url": "/zone=16545/collegiate-calamity"
+              "name": "Silvermoon City: The Darkway",
+              "url": "/zone=16642/the-darkway"
             },
             {
-              "ending": "2 hr 2 min",
-              "endingShort": "2h",
-              "endingUt": 1796828400,
-              "icon": "inv_achievement_zone_harandar",
-              "iconLabel": "Harandar",
-              "iconUrl": "/zone=15355/harandar",
-              "name": "Harandar: The Gulf of Memory",
-              "url": "/zone=16595/the-gulf-of-memory"
+              "ending": "10 hr 40 min",
+              "endingShort": "10h",
+              "endingUt": 1796914800,
+              "icon": "inv_achievement_zone_zulaman1",
+              "iconLabel": "Zul'Aman",
+              "iconUrl": "/zone=15947/zulaman",
+              "name": "Zul'Aman: Atal'Aman",
+              "url": "/zone=16556/atalaman"
             }
           ],
           "icons": ""
@@ -348,7 +355,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-09T12:57:30.362609+00:00"
+    "updated": "2026-12-10T04:19:25.133314+00:00"
   },
   "forever": {
     "events": [
