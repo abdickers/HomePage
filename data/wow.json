@@ -79,16 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797058808,
-              "name": "Zul'Aman",
-              "startingUt": 1797030000
-            },
-            {
-              "endingUt": 1797087608,
-              "name": "Eversong Woods",
-              "startingUt": 1797058800
-            },
-            {
               "endingUt": 1797116408,
               "name": "Harandar",
               "startingUt": 1797087600
@@ -127,6 +117,16 @@
               "endingUt": 1797318008,
               "name": "Eversong Woods",
               "startingUt": 1797289200
+            },
+            {
+              "endingUt": 1797346808,
+              "name": "Zul'Aman",
+              "startingUt": 1797318000
+            },
+            {
+              "endingUt": 1797375608,
+              "name": "Harandar",
+              "startingUt": 1797346800
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797049800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1797048000
-            },
-            {
-              "endingUt": 1797051600,
+              "endingUt": 1797105600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797049800
+              "startingUt": 1797103800
             },
             {
-              "endingUt": 1797053400,
+              "endingUt": 1797107400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1797051600
+              "startingUt": 1797105600
             },
             {
-              "endingUt": 1797055200,
+              "endingUt": 1797109200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797053400
+              "startingUt": 1797107400
             },
             {
-              "endingUt": 1797057000,
+              "endingUt": 1797111000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1797055200
+              "startingUt": 1797109200
+            },
+            {
+              "endingUt": 1797112800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1797111000
             }
           ],
           "icons": ""
@@ -268,24 +268,16 @@
         "content": {
           "lines": [
             {
-              "ending": "10 hr 38 min",
-              "endingShort": "10h",
-              "endingUt": 1797087600,
-              "icon": "inv_achievement_sanktumoflight",
-              "iconLabel": "Eversong Woods",
-              "iconUrl": "/zone=15968/eversong-woods",
-              "name": "Eversong Woods: The Shadow Enclave",
-              "url": "/zone=16594/the-shadow-enclave"
+              "ending": "19 hr 4 min",
+              "endingShort": "19h",
+              "endingUt": 1797174000,
+              "name": "Active"
             },
             {
-              "ending": "10 hr 38 min",
-              "endingShort": "10h",
-              "endingUt": 1797087600,
-              "icon": "inv_achievement_sanktumoflight",
-              "iconLabel": "Silvermoon City",
-              "iconUrl": "/zone=15969/silvermoon-city",
-              "name": "Silvermoon City: The Darkway",
-              "url": "/zone=16642/the-darkway"
+              "ending": "19 hr 4 min",
+              "endingShort": "19h",
+              "endingUt": 1797174000,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -368,7 +360,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-12T04:21:36.485075+00:00"
+    "updated": "2026-12-12T19:55:24.787988+00:00"
   },
   "forever": {
     "events": [
