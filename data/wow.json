@@ -79,16 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797174008,
-              "name": "Eversong Woods",
-              "startingUt": 1797145200
-            },
-            {
-              "endingUt": 1797202808,
-              "name": "Harandar",
-              "startingUt": 1797174000
-            },
-            {
               "endingUt": 1797231608,
               "name": "Zul'Aman",
               "startingUt": 1797202800
@@ -127,6 +117,16 @@
               "endingUt": 1797433208,
               "name": "Harandar",
               "startingUt": 1797404400
+            },
+            {
+              "endingUt": 1797462008,
+              "name": "Zul'Aman",
+              "startingUt": 1797433200
+            },
+            {
+              "endingUt": 1797490808,
+              "name": "Harandar",
+              "startingUt": 1797462000
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797152400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1797150600
-            },
-            {
-              "endingUt": 1797154200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797152400
-            },
-            {
-              "endingUt": 1797156000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1797154200
-            },
-            {
-              "endingUt": 1797157800,
+              "endingUt": 1797211800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1797156000
+              "startingUt": 1797210000
             },
             {
-              "endingUt": 1797159600,
+              "endingUt": 1797213600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797157800
+              "startingUt": 1797211800
+            },
+            {
+              "endingUt": 1797215400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1797213600
+            },
+            {
+              "endingUt": 1797217200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1797215400
+            },
+            {
+              "endingUt": 1797219000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1797217200
             }
           ],
           "icons": ""
@@ -268,20 +268,24 @@
         "content": {
           "lines": [
             {
-              "ending": "6 hr 14 min",
-              "endingShort": "6h",
-              "endingUt": 1797174000,
-              "icon": "inv_achievement_zone_harandar",
-              "iconLabel": "Harandar",
-              "iconUrl": "/zone=15355/harandar",
-              "name": "Harandar: The Grudge Pit",
-              "url": "/zone=16548/the-grudge-pit"
+              "ending": "13 hr 50 min",
+              "endingShort": "13h",
+              "endingUt": 1797260400,
+              "icon": "inv_achievement_sanktumoflight",
+              "iconLabel": "Eversong Woods",
+              "iconUrl": "/zone=15968/eversong-woods",
+              "name": "Eversong Woods: The Shadow Enclave",
+              "url": "/zone=16594/the-shadow-enclave"
             },
             {
-              "ending": "6 hr 14 min",
-              "endingShort": "6h",
-              "endingUt": 1797174000,
-              "name": "Active"
+              "ending": "13 hr 50 min",
+              "endingShort": "13h",
+              "endingUt": 1797260400,
+              "icon": "inv_achievement_sanktumoflight",
+              "iconLabel": "Silvermoon City",
+              "iconUrl": "/zone=15969/silvermoon-city",
+              "name": "Silvermoon City: The Darkway",
+              "url": "/zone=16642/the-darkway"
             }
           ],
           "icons": ""
@@ -358,7 +362,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-13T08:45:17.875363+00:00"
+    "updated": "2026-12-14T01:09:15.466122+00:00"
   },
   "forever": {
     "events": [
