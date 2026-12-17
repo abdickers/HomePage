@@ -52,6 +52,13 @@
               "iconUrl": "/item=264274/fabled-adventurers-cache",
               "name": "Special Assignment: Push Back the Light",
               "url": "/quest=93013/special-assignment-push-back-the-light"
+            },
+            {
+              "icon": "inv_misc_treasurechest05b",
+              "iconLabel": "Reward: Fabled Adventurer's Cache",
+              "iconUrl": "/item=264274/fabled-adventurers-cache",
+              "name": "Special Assignment: Demand and Supply",
+              "url": "/quest=95921/special-assignment-demand-and-supply"
             }
           ],
           "icons": ""
@@ -64,11 +71,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1797519608,
-              "name": "Zul'Aman",
-              "startingUt": 1797490800
-            },
             {
               "endingUt": 1797548408,
               "name": "Eversong Woods",
@@ -113,6 +115,11 @@
               "endingUt": 1797778808,
               "name": "Zul'Aman",
               "startingUt": 1797750000
+            },
+            {
+              "endingUt": 1797807608,
+              "name": "Harandar",
+              "startingUt": 1797778800
             }
           ],
           "icons": ""
@@ -191,29 +198,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797516000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1797514200
-            },
-            {
-              "endingUt": 1797517800,
+              "endingUt": 1797535800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1797516000
+              "startingUt": 1797534000
             },
             {
-              "endingUt": 1797519600,
+              "endingUt": 1797537600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797517800
+              "startingUt": 1797535800
             },
             {
-              "endingUt": 1797521400,
+              "endingUt": 1797539400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1797519600
+              "startingUt": 1797537600
             },
             {
-              "endingUt": 1797523200,
+              "endingUt": 1797541200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797521400
+              "startingUt": 1797539400
+            },
+            {
+              "endingUt": 1797543000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1797541200
             }
           ],
           "icons": ""
@@ -254,34 +261,16 @@
         "content": {
           "lines": [
             {
-              "ending": "1 hr 28 min",
-              "endingShort": "1h",
-              "endingUt": 1797519600,
-              "icon": "inv_achievement_sanktumoflight",
-              "iconLabel": "Silvermoon City",
-              "iconUrl": "/zone=15969/silvermoon-city",
-              "name": "Silvermoon City: Collegiate Calamity",
-              "url": "/zone=16545/collegiate-calamity"
+              "ending": "19 hr 51 min",
+              "endingShort": "19h",
+              "endingUt": 1797606000,
+              "name": "Active"
             },
             {
-              "ending": "1 hr 28 min",
-              "endingShort": "1h",
-              "endingUt": 1797519600,
-              "icon": "inv_zone_voidstorm",
-              "iconLabel": "Voidstorm",
-              "iconUrl": "/zone=15458/voidstorm",
-              "name": "Voidstorm: Sunkiller Sanctum",
-              "url": "/zone=16592/sunkiller-sanctum"
-            },
-            {
-              "ending": "1 hr 28 min",
-              "endingShort": "1h",
-              "endingUt": 1797519600,
-              "icon": "inv_achievement_sanktumoflight",
-              "iconLabel": "Silvermoon City",
-              "iconUrl": "/zone=15969/silvermoon-city",
-              "name": "Silvermoon City: The Darkway",
-              "url": "/zone=16642/the-darkway"
+              "ending": "19 hr 51 min",
+              "endingShort": "19h",
+              "endingUt": 1797606000,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -370,7 +359,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-17T13:31:23.131097+00:00"
+    "updated": "2026-12-17T19:08:14.393407+00:00"
   },
   "forever": {
     "events": [
