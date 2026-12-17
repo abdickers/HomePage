@@ -198,29 +198,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797535800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1797534000
-            },
-            {
-              "endingUt": 1797537600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1797535800
-            },
-            {
-              "endingUt": 1797539400,
+              "endingUt": 1797548400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1797537600
+              "startingUt": 1797546600
             },
             {
-              "endingUt": 1797541200,
+              "endingUt": 1797550200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797539400
+              "startingUt": 1797548400
             },
             {
-              "endingUt": 1797543000,
+              "endingUt": 1797552000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1797541200
+              "startingUt": 1797550200
+            },
+            {
+              "endingUt": 1797553800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1797552000
+            },
+            {
+              "endingUt": 1797555600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1797553800
             }
           ],
           "icons": ""
@@ -261,14 +261,14 @@
         "content": {
           "lines": [
             {
-              "ending": "19 hr 51 min",
-              "endingShort": "19h",
+              "ending": "16 hr 5 min",
+              "endingShort": "16h",
               "endingUt": 1797606000,
               "name": "Active"
             },
             {
-              "ending": "19 hr 51 min",
-              "endingShort": "19h",
+              "ending": "16 hr 5 min",
+              "endingShort": "16h",
               "endingUt": 1797606000,
               "name": "Active"
             }
@@ -359,7 +359,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-17T19:08:14.393407+00:00"
+    "updated": "2026-12-17T22:54:57.184291+00:00"
   },
   "forever": {
     "events": [
