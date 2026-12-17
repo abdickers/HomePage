@@ -185,29 +185,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797467400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1797465600
-            },
-            {
-              "endingUt": 1797469200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797467400
-            },
-            {
-              "endingUt": 1797471000,
+              "endingUt": 1797489000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1797469200
+              "startingUt": 1797487200
             },
             {
-              "endingUt": 1797472800,
+              "endingUt": 1797490800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1797471000
+              "startingUt": 1797489000
             },
             {
-              "endingUt": 1797474600,
+              "endingUt": 1797492600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797472800
+              "startingUt": 1797490800
+            },
+            {
+              "endingUt": 1797494400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1797492600
+            },
+            {
+              "endingUt": 1797496200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1797494400
             }
           ],
           "icons": ""
@@ -248,8 +248,8 @@
         "content": {
           "lines": [
             {
-              "ending": "14 hr 37 min",
-              "endingShort": "14h",
+              "ending": "8 hr 40 min",
+              "endingShort": "8h",
               "endingUt": 1797519600,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
@@ -258,8 +258,18 @@
               "url": "/zone=16545/collegiate-calamity"
             },
             {
-              "ending": "14 hr 37 min",
-              "endingShort": "14h",
+              "ending": "8 hr 40 min",
+              "endingShort": "8h",
+              "endingUt": 1797519600,
+              "icon": "inv_zone_voidstorm",
+              "iconLabel": "Voidstorm",
+              "iconUrl": "/zone=15458/voidstorm",
+              "name": "Voidstorm: Sunkiller Sanctum",
+              "url": "/zone=16592/sunkiller-sanctum"
+            },
+            {
+              "ending": "8 hr 40 min",
+              "endingShort": "8h",
               "endingUt": 1797519600,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
@@ -354,7 +364,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-17T00:22:48.201369+00:00"
+    "updated": "2026-12-17T06:19:14.946281+00:00"
   },
   "forever": {
     "events": [
