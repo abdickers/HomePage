@@ -57,6 +57,13 @@
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
+              "name": "Special Assignment: Agents of the Shield",
+              "url": "/quest=93244/special-assignment-agents-of-the-shield"
+            },
+            {
+              "icon": "inv_misc_treasurechest05b",
+              "iconLabel": "Reward: Fabled Adventurer's Cache",
+              "iconUrl": "/item=264274/fabled-adventurers-cache",
               "name": "Special Assignment: Demand and Supply",
               "url": "/quest=95921/special-assignment-demand-and-supply"
             }
@@ -198,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797611400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1797609600
-            },
-            {
-              "endingUt": 1797613200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797611400
-            },
-            {
-              "endingUt": 1797615000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1797613200
-            },
-            {
-              "endingUt": 1797616800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1797615000
-            },
-            {
-              "endingUt": 1797618600,
+              "endingUt": 1797627600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797616800
+              "startingUt": 1797625800
+            },
+            {
+              "endingUt": 1797629400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1797627600
+            },
+            {
+              "endingUt": 1797631200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1797629400
+            },
+            {
+              "endingUt": 1797633000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1797631200
+            },
+            {
+              "endingUt": 1797634800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1797633000
             }
           ],
           "icons": ""
@@ -261,14 +268,14 @@
         "content": {
           "lines": [
             {
-              "ending": "22 hr 36 min",
-              "endingShort": "22h",
+              "ending": "18 hr 18 min",
+              "endingShort": "18h",
               "endingUt": 1797692400,
               "name": "Active"
             },
             {
-              "ending": "22 hr 36 min",
-              "endingShort": "22h",
+              "ending": "18 hr 18 min",
+              "endingShort": "18h",
               "endingUt": 1797692400,
               "name": "Active"
             }
@@ -359,7 +366,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-18T16:23:28.353055+00:00"
+    "updated": "2026-12-18T20:41:58.421579+00:00"
   },
   "forever": {
     "events": [
