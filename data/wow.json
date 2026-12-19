@@ -79,11 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797692408,
-              "name": "Harandar",
-              "startingUt": 1797663600
-            },
-            {
               "endingUt": 1797721208,
               "name": "Eversong Woods",
               "startingUt": 1797692400
@@ -127,6 +122,11 @@
               "endingUt": 1797951608,
               "name": "Zul'Aman",
               "startingUt": 1797922800
+            },
+            {
+              "endingUt": 1797980408,
+              "name": "Harandar",
+              "startingUt": 1797951600
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797687000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1797685200
-            },
-            {
-              "endingUt": 1797688800,
+              "endingUt": 1797706800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1797687000
+              "startingUt": 1797705000
             },
             {
-              "endingUt": 1797690600,
+              "endingUt": 1797708600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797688800
+              "startingUt": 1797706800
             },
             {
-              "endingUt": 1797692400,
+              "endingUt": 1797710400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1797690600
+              "startingUt": 1797708600
             },
             {
-              "endingUt": 1797694200,
+              "endingUt": 1797712200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797692400
+              "startingUt": 1797710400
+            },
+            {
+              "endingUt": 1797714000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1797712200
             }
           ],
           "icons": ""
@@ -268,24 +268,16 @@
         "content": {
           "lines": [
             {
-              "ending": "1 hr 35 min",
-              "endingShort": "1h",
-              "endingUt": 1797692400,
-              "icon": "inv_zone_voidstorm",
-              "iconLabel": "Voidstorm",
-              "iconUrl": "/zone=15458/voidstorm",
-              "name": "Voidstorm: Sunkiller Sanctum",
-              "url": "/zone=16592/sunkiller-sanctum"
+              "ending": "20 hr 22 min",
+              "endingShort": "20h",
+              "endingUt": 1797778800,
+              "name": "Active"
             },
             {
-              "ending": "1 hr 35 min",
-              "endingShort": "1h",
-              "endingUt": 1797692400,
-              "icon": "inv_achievement_zone_harandar",
-              "iconLabel": "Harandar",
-              "iconUrl": "/zone=15355/harandar",
-              "name": "Harandar: The Grudge Pit",
-              "url": "/zone=16548/the-grudge-pit"
+              "ending": "20 hr 22 min",
+              "endingShort": "20h",
+              "endingUt": 1797778800,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -374,7 +366,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-19T13:24:30.535764+00:00"
+    "updated": "2026-12-19T18:37:12.300046+00:00"
   },
   "forever": {
     "events": [
