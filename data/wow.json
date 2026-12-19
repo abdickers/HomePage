@@ -17,16 +17,16 @@
               "url": "/affix=9/tyrannical"
             },
             {
-              "icon": "ability_toughness",
-              "name": "Fortified",
-              "side": "both",
-              "url": "/affix=10/fortified"
-            },
-            {
               "icon": "inv_cosmicvoid_buff",
               "name": "Xal'atath's Bargain: Voidbound",
               "side": "both",
               "url": "/affix=158/xalataths-bargain-voidbound"
+            },
+            {
+              "icon": "ability_toughness",
+              "name": "Fortified",
+              "side": "both",
+              "url": "/affix=10/fortified"
             },
             {
               "icon": "ability_racial_chillofnight",
@@ -47,11 +47,11 @@
         "content": {
           "lines": [
             {
-              "icon": "inv_misc_treasurechest05b",
-              "iconLabel": "Reward: Fabled Adventurer's Cache",
-              "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: Push Back the Light",
-              "url": "/quest=93013/special-assignment-push-back-the-light"
+              "icon": "8032875",
+              "iconLabel": "Reward: A Stack of Snacks",
+              "iconUrl": "/achievement=63633/a-stack-of-snacks",
+              "name": "Ki'clak Snack Attack",
+              "url": "/quest=94967/kiclak-snack-attack"
             },
             {
               "icon": "inv_misc_treasurechest05b",
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797642000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1797640200
-            },
-            {
-              "endingUt": 1797643800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1797642000
-            },
-            {
-              "endingUt": 1797645600,
+              "endingUt": 1797663600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797643800
+              "startingUt": 1797661800
             },
             {
-              "endingUt": 1797647400,
+              "endingUt": 1797665400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1797645600
+              "startingUt": 1797663600
             },
             {
-              "endingUt": 1797649200,
+              "endingUt": 1797667200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797647400
+              "startingUt": 1797665400
+            },
+            {
+              "endingUt": 1797669000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1797667200
+            },
+            {
+              "endingUt": 1797670800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1797669000
             }
           ],
           "icons": ""
@@ -268,16 +268,24 @@
         "content": {
           "lines": [
             {
-              "ending": "14 hr 16 min",
-              "endingShort": "14h",
+              "ending": "8 hr 28 min",
+              "endingShort": "8h",
               "endingUt": 1797692400,
-              "name": "Active"
+              "icon": "inv_zone_voidstorm",
+              "iconLabel": "Voidstorm",
+              "iconUrl": "/zone=15458/voidstorm",
+              "name": "Voidstorm: Sunkiller Sanctum",
+              "url": "/zone=16592/sunkiller-sanctum"
             },
             {
-              "ending": "14 hr 16 min",
-              "endingShort": "14h",
+              "ending": "8 hr 28 min",
+              "endingShort": "8h",
               "endingUt": 1797692400,
-              "name": "Active"
+              "icon": "inv_achievement_zone_harandar",
+              "iconLabel": "Harandar",
+              "iconUrl": "/zone=15355/harandar",
+              "name": "Harandar: The Grudge Pit",
+              "url": "/zone=16548/the-grudge-pit"
             }
           ],
           "icons": ""
@@ -366,7 +374,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-19T00:43:17.118692+00:00"
+    "updated": "2026-12-19T06:31:19.821083+00:00"
   },
   "forever": {
     "events": [
