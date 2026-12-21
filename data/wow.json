@@ -57,6 +57,13 @@
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
+              "name": "Special Assignment: Shade and Claw",
+              "url": "/quest=92139/special-assignment-shade-and-claw"
+            },
+            {
+              "icon": "inv_misc_treasurechest05b",
+              "iconLabel": "Reward: Fabled Adventurer's Cache",
+              "iconUrl": "/item=264274/fabled-adventurers-cache",
               "name": "Special Assignment: Agents of the Shield",
               "url": "/quest=93244/special-assignment-agents-of-the-shield"
             },
@@ -78,11 +85,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1797807608,
-              "name": "Harandar",
-              "startingUt": 1797778800
-            },
             {
               "endingUt": 1797836408,
               "name": "Eversong Woods",
@@ -127,6 +129,11 @@
               "endingUt": 1798066808,
               "name": "Eversong Woods",
               "startingUt": 1798038000
+            },
+            {
+              "endingUt": 1798095608,
+              "name": "Zul'Aman",
+              "startingUt": 1798066800
             }
           ],
           "icons": ""
@@ -205,29 +212,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797807600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1797805800
-            },
-            {
-              "endingUt": 1797809400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1797807600
-            },
-            {
-              "endingUt": 1797811200,
+              "endingUt": 1797820200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797809400
+              "startingUt": 1797818400
             },
             {
-              "endingUt": 1797813000,
+              "endingUt": 1797822000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1797811200
+              "startingUt": 1797820200
             },
             {
-              "endingUt": 1797814800,
+              "endingUt": 1797823800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1797813000
+              "startingUt": 1797822000
+            },
+            {
+              "endingUt": 1797825600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1797823800
+            },
+            {
+              "endingUt": 1797827400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1797825600
             }
           ],
           "icons": ""
@@ -268,16 +275,24 @@
         "content": {
           "lines": [
             {
-              "ending": "16 hr 24 min",
-              "endingShort": "16h",
+              "ending": "12 hr 37 min",
+              "endingShort": "12h",
               "endingUt": 1797865200,
-              "name": "Active"
+              "icon": "inv_zone_voidstorm",
+              "iconLabel": "Voidstorm",
+              "iconUrl": "/zone=15458/voidstorm",
+              "name": "Voidstorm: Sunkiller Sanctum",
+              "url": "/zone=16592/sunkiller-sanctum"
             },
             {
-              "ending": "16 hr 24 min",
-              "endingShort": "16h",
+              "ending": "12 hr 37 min",
+              "endingShort": "12h",
               "endingUt": 1797865200,
-              "name": "Active"
+              "icon": "inv_zone_voidstorm",
+              "iconLabel": "Voidstorm",
+              "iconUrl": "/zone=15458/voidstorm",
+              "name": "Voidstorm: Shadowguard Point",
+              "url": "/zone=16549/shadowguard-point"
             }
           ],
           "icons": ""
@@ -366,7 +381,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-20T22:35:29.147603+00:00"
+    "updated": "2026-12-21T02:22:12.664452+00:00"
   },
   "forever": {
     "events": [
