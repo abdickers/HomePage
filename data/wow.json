@@ -160,29 +160,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797958800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1797957000
-            },
-            {
-              "endingUt": 1797960600,
+              "endingUt": 1797978600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797958800
+              "startingUt": 1797976800
             },
             {
-              "endingUt": 1797962400,
+              "endingUt": 1797980400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1797960600
+              "startingUt": 1797978600
             },
             {
-              "endingUt": 1797964200,
+              "endingUt": 1797982200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797962400
+              "startingUt": 1797980400
             },
             {
-              "endingUt": 1797966000,
+              "endingUt": 1797984000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1797964200
+              "startingUt": 1797982200
+            },
+            {
+              "endingUt": 1797985800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1797984000
             }
           ],
           "icons": ""
@@ -223,14 +223,18 @@
         "content": {
           "lines": [
             {
-              "ending": "22 hr 54 sec",
-              "endingShort": "22h",
+              "ending": "16 hr 47 min",
+              "endingShort": "16h",
               "endingUt": 1798038000,
-              "name": "Active"
+              "icon": "inv_achievement_sanktumoflight",
+              "iconLabel": "Silvermoon City",
+              "iconUrl": "/zone=15969/silvermoon-city",
+              "name": "Silvermoon City: Collegiate Calamity",
+              "url": "/zone=16545/collegiate-calamity"
             },
             {
-              "ending": "22 hr 54 sec",
-              "endingShort": "22h",
+              "ending": "16 hr 47 min",
+              "endingShort": "16h",
               "endingUt": 1798038000,
               "name": "Active"
             }
@@ -321,7 +325,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-22T16:59:34.574552+00:00"
+    "updated": "2026-12-22T22:12:54.565862+00:00"
   },
   "forever": {
     "events": [
