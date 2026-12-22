@@ -3,38 +3,7 @@
     "groups": [
       {
         "content": {
-          "lines": [
-            {
-              "icon": "ability_evoker_bronze_01",
-              "name": "Lindormi's Guidance",
-              "side": "both",
-              "url": "/affix=165/lindormis-guidance"
-            },
-            {
-              "icon": "achievement_boss_archaedas",
-              "name": "Tyrannical",
-              "side": "both",
-              "url": "/affix=9/tyrannical"
-            },
-            {
-              "icon": "inv_cosmicvoid_buff",
-              "name": "Xal'atath's Bargain: Voidbound",
-              "side": "both",
-              "url": "/affix=158/xalataths-bargain-voidbound"
-            },
-            {
-              "icon": "ability_toughness",
-              "name": "Fortified",
-              "side": "both",
-              "url": "/affix=10/fortified"
-            },
-            {
-              "icon": "ability_racial_chillofnight",
-              "name": "Xal'atath's Guile",
-              "side": "both",
-              "url": "/affix=147/xalataths-guile"
-            }
-          ],
+          "lines": [],
           "icons": "large"
         },
         "id": "mythicaffix",
@@ -47,32 +16,11 @@
         "content": {
           "lines": [
             {
-              "icon": "8032875",
-              "iconLabel": "Reward: A Stack of Snacks",
-              "iconUrl": "/achievement=63633/a-stack-of-snacks",
-              "name": "Ki'clak Snack Attack",
-              "url": "/quest=94967/kiclak-snack-attack"
-            },
-            {
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
               "name": "Special Assignment: Shade and Claw",
               "url": "/quest=92139/special-assignment-shade-and-claw"
-            },
-            {
-              "icon": "inv_misc_treasurechest05b",
-              "iconLabel": "Reward: Fabled Adventurer's Cache",
-              "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: Agents of the Shield",
-              "url": "/quest=93244/special-assignment-agents-of-the-shield"
-            },
-            {
-              "icon": "inv_misc_treasurechest05b",
-              "iconLabel": "Reward: Fabled Adventurer's Cache",
-              "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: Demand and Supply",
-              "url": "/quest=95921/special-assignment-demand-and-supply"
             }
           ],
           "icons": ""
@@ -85,11 +33,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1797951608,
-              "name": "Zul'Aman",
-              "startingUt": 1797922800
-            },
             {
               "endingUt": 1797980408,
               "name": "Harandar",
@@ -134,6 +77,11 @@
               "endingUt": 1798210808,
               "name": "Zul'Aman",
               "startingUt": 1798182000
+            },
+            {
+              "endingUt": 1798239608,
+              "name": "Eversong Woods",
+              "startingUt": 1798210800
             }
           ],
           "icons": ""
@@ -148,8 +96,8 @@
         "content": {
           "lines": [
             {
-              "name": "Naigtal",
-              "url": "/zone=16943/naigtal"
+              "name": "Val",
+              "url": "/zone=16900/val"
             }
           ],
           "icons": ""
@@ -164,8 +112,8 @@
         "content": {
           "lines": [
             {
-              "name": "Eversong Woods",
-              "url": "/zone=15968/eversong-woods"
+              "name": "Zul'Aman",
+              "url": "/zone=15947/zulaman"
             }
           ],
           "icons": ""
@@ -180,8 +128,8 @@
         "content": {
           "lines": [
             {
-              "name": "Zul'Aman",
-              "url": "/zone=15947/zulaman"
+              "name": "Eversong Woods",
+              "url": "/zone=15968/eversong-woods"
             }
           ],
           "icons": ""
@@ -196,8 +144,8 @@
         "content": {
           "lines": [
             {
-              "name": "Eversong Woods",
-              "url": "/zone=15968/eversong-woods"
+              "name": "Zul'Aman",
+              "url": "/zone=15947/zulaman"
             }
           ],
           "icons": ""
@@ -212,29 +160,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797931800,
+              "endingUt": 1797958800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1797930000
+              "startingUt": 1797957000
             },
             {
-              "endingUt": 1797933600,
+              "endingUt": 1797960600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797931800
+              "startingUt": 1797958800
             },
             {
-              "endingUt": 1797935400,
+              "endingUt": 1797962400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1797933600
+              "startingUt": 1797960600
             },
             {
-              "endingUt": 1797937200,
+              "endingUt": 1797964200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797935400
+              "startingUt": 1797962400
             },
             {
-              "endingUt": 1797939000,
+              "endingUt": 1797966000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1797937200
+              "startingUt": 1797964200
             }
           ],
           "icons": ""
@@ -275,34 +223,16 @@
         "content": {
           "lines": [
             {
-              "ending": "5 hr 46 min",
-              "endingShort": "5h",
-              "endingUt": 1797951600,
-              "icon": "inv_achievement_zone_harandar",
-              "iconLabel": "Harandar",
-              "iconUrl": "/zone=15355/harandar",
-              "name": "Harandar: The Gulf of Memory",
-              "url": "/zone=16595/the-gulf-of-memory"
+              "ending": "22 hr 54 sec",
+              "endingShort": "22h",
+              "endingUt": 1798038000,
+              "name": "Active"
             },
             {
-              "ending": "5 hr 46 min",
-              "endingShort": "5h",
-              "endingUt": 1797951600,
-              "icon": "inv_achievement_zone_zulaman1",
-              "iconLabel": "Zul'Aman",
-              "iconUrl": "/zone=15947/zulaman",
-              "name": "Zul'Aman: Twilight Crypts",
-              "url": "/zone=16557/twilight-crypts"
-            },
-            {
-              "ending": "5 hr 46 min",
-              "endingShort": "5h",
-              "endingUt": 1797951600,
-              "icon": "inv_achievement_zone_zulaman1",
-              "iconLabel": "Zul'Aman",
-              "iconUrl": "/zone=15947/zulaman",
-              "name": "Zul'Aman: Atal'Aman",
-              "url": "/zone=16556/atalaman"
+              "ending": "22 hr 54 sec",
+              "endingShort": "22h",
+              "endingUt": 1798038000,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -326,9 +256,9 @@
             },
             {
               "icon": "calendar_brawl",
-              "name": "PvP Brawl: Deep Six",
+              "name": "PvP Brawl: Arathi Blizzard",
               "side": "both",
-              "url": "/event=702/pvp-brawl-deep-six"
+              "url": "/event=666/pvp-brawl-arathi-blizzard"
             },
             {
               "icon": "calendar_turbulenttimewaysstart",
@@ -337,16 +267,16 @@
               "url": "/event=1425/turbulent-timeways"
             },
             {
-              "icon": "calendar_delvesstart",
-              "name": "Delves Bonus Event",
-              "side": "both",
-              "url": "/event=1559/delves-bonus-event"
-            },
-            {
-              "icon": "calendar_dragonflightstart",
+              "icon": "calendar_weekendclassicstart",
               "name": "Timewalking Dungeon Event",
               "side": "both",
-              "url": "/event=1722/timewalking-dungeon-event"
+              "url": "/event=1508/timewalking-dungeon-event"
+            },
+            {
+              "icon": "calendar_weekendmidnightstart",
+              "name": "Midnight Dungeon Event",
+              "side": "both",
+              "url": "/event=1802/midnight-dungeon-event"
             }
           ],
           "icons": ""
@@ -359,9 +289,9 @@
         "content": {
           "lines": [
             {
-              "name": "Predaxas",
+              "name": "Lu'ashal",
               "side": "both",
-              "url": "/quest=92636/predaxas"
+              "url": "/quest=92560/luashal"
             }
           ],
           "icons": ""
@@ -391,7 +321,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-22T09:13:06.678275+00:00"
+    "updated": "2026-12-22T16:59:34.574552+00:00"
   },
   "forever": {
     "events": [
