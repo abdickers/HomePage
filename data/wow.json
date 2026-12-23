@@ -3,7 +3,32 @@
     "groups": [
       {
         "content": {
-          "lines": [],
+          "lines": [
+            {
+              "icon": "achievement_boss_archaedas",
+              "name": "Tyrannical",
+              "side": "both",
+              "url": "/affix=9/tyrannical"
+            },
+            {
+              "icon": "ability_toughness",
+              "name": "Fortified",
+              "side": "both",
+              "url": "/affix=10/fortified"
+            },
+            {
+              "icon": "inv_ability_voidweaverpriest_entropicrift",
+              "name": "Xal'atath's Bargain: Devour",
+              "side": "both",
+              "url": "/affix=160/xalataths-bargain-devour"
+            },
+            {
+              "icon": "ability_racial_chillofnight",
+              "name": "Xal'atath's Guile",
+              "side": "both",
+              "url": "/affix=147/xalataths-guile"
+            }
+          ],
           "icons": "large"
         },
         "id": "mythicaffix",
@@ -33,11 +58,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1798009208,
-              "name": "Eversong Woods",
-              "startingUt": 1797980400
-            },
             {
               "endingUt": 1798038008,
               "name": "Zul'Aman",
@@ -82,6 +102,11 @@
               "endingUt": 1798268408,
               "name": "Harandar",
               "startingUt": 1798239600
+            },
+            {
+              "endingUt": 1798297208,
+              "name": "Zul'Aman",
+              "startingUt": 1798268400
             }
           ],
           "icons": ""
@@ -160,29 +185,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1797994800,
+              "endingUt": 1798021800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1797993000
+              "startingUt": 1798020000
             },
             {
-              "endingUt": 1797996600,
+              "endingUt": 1798023600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1797994800
+              "startingUt": 1798021800
             },
             {
-              "endingUt": 1797998400,
+              "endingUt": 1798025400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1797996600
+              "startingUt": 1798023600
             },
             {
-              "endingUt": 1798000200,
+              "endingUt": 1798027200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1797998400
+              "startingUt": 1798025400
             },
             {
-              "endingUt": 1798002000,
+              "endingUt": 1798029000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1798000200
+              "startingUt": 1798027200
             }
           ],
           "icons": ""
@@ -223,8 +248,8 @@
         "content": {
           "lines": [
             {
-              "ending": "12 hr 21 min",
-              "endingShort": "12h",
+              "ending": "4 hr 30 min",
+              "endingShort": "4h",
               "endingUt": 1798038000,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
@@ -233,8 +258,8 @@
               "url": "/zone=16545/collegiate-calamity"
             },
             {
-              "ending": "12 hr 21 min",
-              "endingShort": "12h",
+              "ending": "4 hr 30 min",
+              "endingShort": "4h",
               "endingUt": 1798038000,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Eversong Woods",
@@ -329,7 +354,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-23T02:38:11.039398+00:00"
+    "updated": "2026-12-23T10:30:00.782536+00:00"
   },
   "forever": {
     "events": [
