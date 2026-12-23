@@ -59,11 +59,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798066808,
-              "name": "Eversong Woods",
-              "startingUt": 1798038000
-            },
-            {
               "endingUt": 1798095608,
               "name": "Zul'Aman",
               "startingUt": 1798066800
@@ -185,29 +180,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798048800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1798047000
-            },
-            {
-              "endingUt": 1798050600,
+              "endingUt": 1798068600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1798048800
+              "startingUt": 1798066800
             },
             {
-              "endingUt": 1798052400,
+              "endingUt": 1798070400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1798050600
+              "startingUt": 1798068600
             },
             {
-              "endingUt": 1798054200,
+              "endingUt": 1798072200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798052400
+              "startingUt": 1798070400
             },
             {
-              "endingUt": 1798056000,
+              "endingUt": 1798074000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1798054200
+              "startingUt": 1798072200
+            },
+            {
+              "endingUt": 1798075800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1798074000
             }
           ],
           "icons": ""
@@ -248,14 +243,14 @@
         "content": {
           "lines": [
             {
-              "ending": "21 hr 54 sec",
-              "endingShort": "21h",
+              "ending": "15 hr 42 min",
+              "endingShort": "15h",
               "endingUt": 1798124400,
               "name": "Active"
             },
             {
-              "ending": "21 hr 54 sec",
-              "endingShort": "21h",
+              "ending": "15 hr 42 min",
+              "endingShort": "15h",
               "endingUt": 1798124400,
               "name": "Active"
             }
@@ -346,7 +341,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-23T17:59:07.666599+00:00"
+    "updated": "2026-12-23T23:17:16.020080+00:00"
   },
   "forever": {
     "events": [
