@@ -66,11 +66,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798124408,
-              "name": "Harandar",
-              "startingUt": 1798095600
-            },
-            {
               "endingUt": 1798153208,
               "name": "Eversong Woods",
               "startingUt": 1798124400
@@ -114,6 +109,11 @@
               "endingUt": 1798383608,
               "name": "Eversong Woods",
               "startingUt": 1798354800
+            },
+            {
+              "endingUt": 1798412408,
+              "name": "Zul'Aman",
+              "startingUt": 1798383600
             }
           ],
           "icons": ""
@@ -192,29 +192,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798113600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1798111800
-            },
-            {
-              "endingUt": 1798115400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1798113600
-            },
-            {
-              "endingUt": 1798117200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798115400
-            },
-            {
-              "endingUt": 1798119000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1798117200
-            },
-            {
-              "endingUt": 1798120800,
+              "endingUt": 1798138800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1798119000
+              "startingUt": 1798137000
+            },
+            {
+              "endingUt": 1798140600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1798138800
+            },
+            {
+              "endingUt": 1798142400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1798140600
+            },
+            {
+              "endingUt": 1798144200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1798142400
+            },
+            {
+              "endingUt": 1798146000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1798144200
             }
           ],
           "icons": ""
@@ -255,34 +255,16 @@
         "content": {
           "lines": [
             {
-              "ending": "3 hr 15 min",
-              "endingShort": "3h",
-              "endingUt": 1798124400,
-              "icon": "inv_zone_voidstorm",
-              "iconLabel": "Voidstorm",
-              "iconUrl": "/zone=15458/voidstorm",
-              "name": "Voidstorm: Sunkiller Sanctum",
-              "url": "/zone=16592/sunkiller-sanctum"
+              "ending": "20 hr 1 min",
+              "endingShort": "20h",
+              "endingUt": 1798210800,
+              "name": "Active"
             },
             {
-              "ending": "3 hr 15 min",
-              "endingShort": "3h",
-              "endingUt": 1798124400,
-              "icon": "inv_zone_voidstorm",
-              "iconLabel": "Voidstorm",
-              "iconUrl": "/zone=15458/voidstorm",
-              "name": "Voidstorm: Shadowguard Point",
-              "url": "/zone=16549/shadowguard-point"
-            },
-            {
-              "ending": "3 hr 15 min",
-              "endingShort": "3h",
-              "endingUt": 1798124400,
-              "icon": "inv_achievement_zone_zulaman1",
-              "iconLabel": "Zul'Aman",
-              "iconUrl": "/zone=15947/zulaman",
-              "name": "Zul'Aman: Twilight Crypts",
-              "url": "/zone=16557/twilight-crypts"
+              "ending": "20 hr 1 min",
+              "endingShort": "20h",
+              "endingUt": 1798210800,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -371,7 +353,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-24T11:44:30.567795+00:00"
+    "updated": "2026-12-24T18:58:52.931886+00:00"
   },
   "forever": {
     "events": [
