@@ -102,6 +102,11 @@
               "endingUt": 1798326008,
               "name": "Harandar",
               "startingUt": 1798297200
+            },
+            {
+              "endingUt": 1798354808,
+              "name": "Zul'Aman",
+              "startingUt": 1798326000
             }
           ],
           "icons": ""
@@ -180,29 +185,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798068600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1798066800
-            },
-            {
-              "endingUt": 1798070400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1798068600
-            },
-            {
-              "endingUt": 1798072200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798070400
-            },
-            {
-              "endingUt": 1798074000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1798072200
-            },
-            {
-              "endingUt": 1798075800,
+              "endingUt": 1798084800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1798074000
+              "startingUt": 1798083000
+            },
+            {
+              "endingUt": 1798086600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1798084800
+            },
+            {
+              "endingUt": 1798088400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1798086600
+            },
+            {
+              "endingUt": 1798090200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1798088400
+            },
+            {
+              "endingUt": 1798092000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1798090200
             }
           ],
           "icons": ""
@@ -243,16 +248,24 @@
         "content": {
           "lines": [
             {
-              "ending": "15 hr 42 min",
-              "endingShort": "15h",
+              "ending": "11 hr 29 min",
+              "endingShort": "11h",
               "endingUt": 1798124400,
-              "name": "Active"
+              "icon": "inv_zone_voidstorm",
+              "iconLabel": "Voidstorm",
+              "iconUrl": "/zone=15458/voidstorm",
+              "name": "Voidstorm: Sunkiller Sanctum",
+              "url": "/zone=16592/sunkiller-sanctum"
             },
             {
-              "ending": "15 hr 42 min",
-              "endingShort": "15h",
+              "ending": "11 hr 29 min",
+              "endingShort": "11h",
               "endingUt": 1798124400,
-              "name": "Active"
+              "icon": "inv_achievement_zone_zulaman1",
+              "iconLabel": "Zul'Aman",
+              "iconUrl": "/zone=15947/zulaman",
+              "name": "Zul'Aman: Twilight Crypts",
+              "url": "/zone=16557/twilight-crypts"
             }
           ],
           "icons": ""
@@ -341,7 +354,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-23T23:17:16.020080+00:00"
+    "updated": "2026-12-24T03:30:12.775157+00:00"
   },
   "forever": {
     "events": [
