@@ -79,11 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798210808,
-              "name": "Zul'Aman",
-              "startingUt": 1798182000
-            },
-            {
               "endingUt": 1798239608,
               "name": "Eversong Woods",
               "startingUt": 1798210800
@@ -127,6 +122,11 @@
               "endingUt": 1798470008,
               "name": "Eversong Woods",
               "startingUt": 1798441200
+            },
+            {
+              "endingUt": 1798498808,
+              "name": "Harandar",
+              "startingUt": 1798470000
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798210800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1798209000
-            },
-            {
-              "endingUt": 1798212600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1798210800
-            },
-            {
-              "endingUt": 1798214400,
+              "endingUt": 1798232400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1798212600
+              "startingUt": 1798230600
             },
             {
-              "endingUt": 1798216200,
+              "endingUt": 1798234200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798214400
+              "startingUt": 1798232400
             },
             {
-              "endingUt": 1798218000,
+              "endingUt": 1798236000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1798216200
+              "startingUt": 1798234200
+            },
+            {
+              "endingUt": 1798237800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1798236000
+            },
+            {
+              "endingUt": 1798239600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1798237800
             }
           ],
           "icons": ""
@@ -268,24 +268,24 @@
         "content": {
           "lines": [
             {
-              "ending": "4 min 20 sec",
-              "endingShort": "4m",
-              "endingUt": 1798210800,
-              "icon": "inv_achievement_zone_harandar",
-              "iconLabel": "Harandar",
-              "iconUrl": "/zone=15355/harandar",
-              "name": "Harandar: The Gulf of Memory",
-              "url": "/zone=16595/the-gulf-of-memory"
+              "ending": "18 hr 18 min",
+              "endingShort": "18h",
+              "endingUt": 1798297200,
+              "icon": "inv_achievement_sanktumoflight",
+              "iconLabel": "Silvermoon City",
+              "iconUrl": "/zone=15969/silvermoon-city",
+              "name": "Silvermoon City: Collegiate Calamity",
+              "url": "/zone=16545/collegiate-calamity"
             },
             {
-              "ending": "4 min 20 sec",
-              "endingShort": "4m",
-              "endingUt": 1798210800,
-              "icon": "inv_achievement_zone_zulaman1",
-              "iconLabel": "Zul'Aman",
-              "iconUrl": "/zone=15947/zulaman",
-              "name": "Zul'Aman: Atal'Aman",
-              "url": "/zone=16556/atalaman"
+              "ending": "18 hr 18 min",
+              "endingShort": "18h",
+              "endingUt": 1798297200,
+              "icon": "inv_achievement_sanktumoflight",
+              "iconLabel": "Silvermoon City",
+              "iconUrl": "/zone=15969/silvermoon-city",
+              "name": "Silvermoon City: The Darkway",
+              "url": "/zone=16642/the-darkway"
             }
           ],
           "icons": ""
@@ -374,7 +374,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-25T14:55:46.688048+00:00"
+    "updated": "2026-12-25T20:41:43.039828+00:00"
   },
   "forever": {
     "events": [
