@@ -5,6 +5,12 @@
         "content": {
           "lines": [
             {
+              "icon": "ability_evoker_bronze_01",
+              "name": "Lindormi's Guidance",
+              "side": "both",
+              "url": "/affix=165/lindormis-guidance"
+            },
+            {
               "icon": "achievement_boss_archaedas",
               "name": "Tyrannical",
               "side": "both",
@@ -40,6 +46,13 @@
       {
         "content": {
           "lines": [
+            {
+              "icon": "inv_misc_treasurechest05b",
+              "iconLabel": "Reward: Fabled Adventurer's Cache",
+              "iconUrl": "/item=264274/fabled-adventurers-cache",
+              "name": "Special Assignment: A Hunter's Regret",
+              "url": "/quest=92063/special-assignment-a-hunters-regret"
+            },
             {
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
@@ -192,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798156800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1798155000
-            },
-            {
-              "endingUt": 1798158600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1798156800
-            },
-            {
-              "endingUt": 1798160400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1798158600
-            },
-            {
-              "endingUt": 1798162200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798160400
-            },
-            {
-              "endingUt": 1798164000,
+              "endingUt": 1798182000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1798162200
+              "startingUt": 1798180200
+            },
+            {
+              "endingUt": 1798183800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1798182000
+            },
+            {
+              "endingUt": 1798185600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1798183800
+            },
+            {
+              "endingUt": 1798187400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1798185600
+            },
+            {
+              "endingUt": 1798189200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1798187400
             }
           ],
           "icons": ""
@@ -255,8 +268,8 @@
         "content": {
           "lines": [
             {
-              "ending": "15 hr 22 min",
-              "endingShort": "15h",
+              "ending": "8 hr 27 min",
+              "endingShort": "8h",
               "endingUt": 1798210800,
               "icon": "inv_achievement_zone_zulaman1",
               "iconLabel": "Zul'Aman",
@@ -265,8 +278,8 @@
               "url": "/zone=16556/atalaman"
             },
             {
-              "ending": "15 hr 22 min",
-              "endingShort": "15h",
+              "ending": "8 hr 27 min",
+              "endingShort": "8h",
               "endingUt": 1798210800,
               "name": "Active"
             }
@@ -357,7 +370,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-24T23:37:42.662656+00:00"
+    "updated": "2026-12-25T06:32:27.522177+00:00"
   },
   "forever": {
     "events": [
