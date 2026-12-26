@@ -79,11 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798239608,
-              "name": "Eversong Woods",
-              "startingUt": 1798210800
-            },
-            {
               "endingUt": 1798268408,
               "name": "Harandar",
               "startingUt": 1798239600
@@ -127,6 +122,11 @@
               "endingUt": 1798498808,
               "name": "Harandar",
               "startingUt": 1798470000
+            },
+            {
+              "endingUt": 1798527608,
+              "name": "Zul'Aman",
+              "startingUt": 1798498800
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798232400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1798230600
-            },
-            {
-              "endingUt": 1798234200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798232400
-            },
-            {
-              "endingUt": 1798236000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1798234200
-            },
-            {
-              "endingUt": 1798237800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1798236000
-            },
-            {
-              "endingUt": 1798239600,
+              "endingUt": 1798248600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1798237800
+              "startingUt": 1798246800
+            },
+            {
+              "endingUt": 1798250400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1798248600
+            },
+            {
+              "endingUt": 1798252200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1798250400
+            },
+            {
+              "endingUt": 1798254000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1798252200
+            },
+            {
+              "endingUt": 1798255800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1798254000
             }
           ],
           "icons": ""
@@ -268,8 +268,8 @@
         "content": {
           "lines": [
             {
-              "ending": "18 hr 18 min",
-              "endingShort": "18h",
+              "ending": "13 hr 36 min",
+              "endingShort": "13h",
               "endingUt": 1798297200,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
@@ -278,8 +278,8 @@
               "url": "/zone=16545/collegiate-calamity"
             },
             {
-              "ending": "18 hr 18 min",
-              "endingShort": "18h",
+              "ending": "13 hr 36 min",
+              "endingShort": "13h",
               "endingUt": 1798297200,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
@@ -374,7 +374,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-25T20:41:43.039828+00:00"
+    "updated": "2026-12-26T01:23:51.738222+00:00"
   },
   "forever": {
     "events": [
