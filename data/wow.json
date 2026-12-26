@@ -47,18 +47,18 @@
         "content": {
           "lines": [
             {
-              "icon": "inv_misc_treasurechest05b",
-              "iconLabel": "Reward: Fabled Adventurer's Cache",
-              "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: A Hunter's Regret",
-              "url": "/quest=92063/special-assignment-a-hunters-regret"
+              "icon": "8032875",
+              "iconLabel": "Reward: A Stack of Snacks",
+              "iconUrl": "/achievement=63633/a-stack-of-snacks",
+              "name": "Ki'clak Snack Attack",
+              "url": "/quest=94967/kiclak-snack-attack"
             },
             {
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: Shade and Claw",
-              "url": "/quest=92139/special-assignment-shade-and-claw"
+              "name": "Special Assignment: A Hunter's Regret",
+              "url": "/quest=92063/special-assignment-a-hunters-regret"
             },
             {
               "icon": "inv_misc_treasurechest05b",
@@ -78,11 +78,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1798268408,
-              "name": "Harandar",
-              "startingUt": 1798239600
-            },
             {
               "endingUt": 1798297208,
               "name": "Zul'Aman",
@@ -127,6 +122,11 @@
               "endingUt": 1798527608,
               "name": "Zul'Aman",
               "startingUt": 1798498800
+            },
+            {
+              "endingUt": 1798556408,
+              "name": "Eversong Woods",
+              "startingUt": 1798527600
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798248600,
+              "endingUt": 1798275600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1798246800
+              "startingUt": 1798273800
             },
             {
-              "endingUt": 1798250400,
+              "endingUt": 1798277400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1798248600
+              "startingUt": 1798275600
             },
             {
-              "endingUt": 1798252200,
+              "endingUt": 1798279200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798250400
+              "startingUt": 1798277400
             },
             {
-              "endingUt": 1798254000,
+              "endingUt": 1798281000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1798252200
+              "startingUt": 1798279200
             },
             {
-              "endingUt": 1798255800,
+              "endingUt": 1798282800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1798254000
+              "startingUt": 1798281000
             }
           ],
           "icons": ""
@@ -268,8 +268,8 @@
         "content": {
           "lines": [
             {
-              "ending": "13 hr 36 min",
-              "endingShort": "13h",
+              "ending": "6 hr 10 min",
+              "endingShort": "6h",
               "endingUt": 1798297200,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
@@ -278,8 +278,18 @@
               "url": "/zone=16545/collegiate-calamity"
             },
             {
-              "ending": "13 hr 36 min",
-              "endingShort": "13h",
+              "ending": "6 hr 10 min",
+              "endingShort": "6h",
+              "endingUt": 1798297200,
+              "icon": "inv_achievement_zone_harandar",
+              "iconLabel": "Harandar",
+              "iconUrl": "/zone=15355/harandar",
+              "name": "Harandar: The Grudge Pit",
+              "url": "/zone=16548/the-grudge-pit"
+            },
+            {
+              "ending": "6 hr 10 min",
+              "endingShort": "6h",
               "endingUt": 1798297200,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
@@ -374,7 +384,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-26T01:23:51.738222+00:00"
+    "updated": "2026-12-26T08:49:33.900607+00:00"
   },
   "forever": {
     "events": [
