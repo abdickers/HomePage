@@ -11,12 +11,6 @@
               "url": "/affix=165/lindormis-guidance"
             },
             {
-              "icon": "achievement_boss_archaedas",
-              "name": "Tyrannical",
-              "side": "both",
-              "url": "/affix=9/tyrannical"
-            },
-            {
               "icon": "ability_toughness",
               "name": "Fortified",
               "side": "both",
@@ -27,6 +21,12 @@
               "name": "Xal'atath's Bargain: Devour",
               "side": "both",
               "url": "/affix=160/xalataths-bargain-devour"
+            },
+            {
+              "icon": "achievement_boss_archaedas",
+              "name": "Tyrannical",
+              "side": "both",
+              "url": "/affix=9/tyrannical"
             },
             {
               "icon": "ability_racial_chillofnight",
@@ -79,11 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798354808,
-              "name": "Zul'Aman",
-              "startingUt": 1798326000
-            },
-            {
               "endingUt": 1798383608,
               "name": "Eversong Woods",
               "startingUt": 1798354800
@@ -127,6 +122,11 @@
               "endingUt": 1798614008,
               "name": "Harandar",
               "startingUt": 1798585200
+            },
+            {
+              "endingUt": 1798642808,
+              "name": "Eversong Woods",
+              "startingUt": 1798614000
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798353000,
+              "endingUt": 1798380000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1798351200
+              "startingUt": 1798378200
             },
             {
-              "endingUt": 1798354800,
+              "endingUt": 1798381800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1798353000
+              "startingUt": 1798380000
             },
             {
-              "endingUt": 1798356600,
+              "endingUt": 1798383600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1798354800
+              "startingUt": 1798381800
             },
             {
-              "endingUt": 1798358400,
+              "endingUt": 1798385400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1798356600
+              "startingUt": 1798383600
             },
             {
-              "endingUt": 1798360200,
+              "endingUt": 1798387200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798358400
+              "startingUt": 1798385400
             }
           ],
           "icons": ""
@@ -268,8 +268,8 @@
         "content": {
           "lines": [
             {
-              "ending": "8 hr 55 min",
-              "endingShort": "8h",
+              "ending": "1 hr 18 min",
+              "endingShort": "1h",
               "endingUt": 1798383600,
               "icon": "inv_achievement_zone_harandar",
               "iconLabel": "Harandar",
@@ -278,8 +278,8 @@
               "url": "/zone=16595/the-gulf-of-memory"
             },
             {
-              "ending": "8 hr 55 min",
-              "endingShort": "8h",
+              "ending": "1 hr 18 min",
+              "endingShort": "1h",
               "endingUt": 1798383600,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Eversong Woods",
@@ -288,8 +288,8 @@
               "url": "/zone=16594/the-shadow-enclave"
             },
             {
-              "ending": "8 hr 55 min",
-              "endingShort": "8h",
+              "ending": "1 hr 18 min",
+              "endingShort": "1h",
               "endingUt": 1798383600,
               "icon": "inv_achievement_zone_zulaman1",
               "iconLabel": "Zul'Aman",
@@ -384,7 +384,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-27T06:04:37.724102+00:00"
+    "updated": "2026-12-27T13:41:10.305615+00:00"
   },
   "forever": {
     "events": [
