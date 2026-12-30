@@ -72,11 +72,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798671608,
-              "name": "Zul'Aman",
-              "startingUt": 1798642800
-            },
-            {
               "endingUt": 1798700408,
               "name": "Eversong Woods",
               "startingUt": 1798671600
@@ -120,6 +115,11 @@
               "endingUt": 1798930808,
               "name": "Harandar",
               "startingUt": 1798902000
+            },
+            {
+              "endingUt": 1798959608,
+              "name": "Eversong Woods",
+              "startingUt": 1798930800
             }
           ],
           "icons": ""
@@ -198,29 +198,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798653600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1798651800
-            },
-            {
-              "endingUt": 1798655400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1798653600
-            },
-            {
-              "endingUt": 1798657200,
+              "endingUt": 1798675200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798655400
+              "startingUt": 1798673400
             },
             {
-              "endingUt": 1798659000,
+              "endingUt": 1798677000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1798657200
+              "startingUt": 1798675200
             },
             {
-              "endingUt": 1798660800,
+              "endingUt": 1798678800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1798659000
+              "startingUt": 1798677000
+            },
+            {
+              "endingUt": 1798680600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1798678800
+            },
+            {
+              "endingUt": 1798682400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1798680600
             }
           ],
           "icons": ""
@@ -261,14 +261,18 @@
         "content": {
           "lines": [
             {
-              "ending": "21 hr 11 min",
-              "endingShort": "21h",
+              "ending": "15 hr 10 min",
+              "endingShort": "15h",
               "endingUt": 1798729200,
-              "name": "Active"
+              "icon": "inv_achievement_zone_zulaman1",
+              "iconLabel": "Zul'Aman",
+              "iconUrl": "/zone=15947/zulaman",
+              "name": "Zul'Aman: Atal'Aman",
+              "url": "/zone=16556/atalaman"
             },
             {
-              "ending": "21 hr 11 min",
-              "endingShort": "21h",
+              "ending": "15 hr 10 min",
+              "endingShort": "15h",
               "endingUt": 1798729200,
               "name": "Active"
             }
@@ -353,7 +357,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-30T17:49:01.149635+00:00"
+    "updated": "2026-12-30T23:49:07.805203+00:00"
   },
   "forever": {
     "events": [
