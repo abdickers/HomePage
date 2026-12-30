@@ -50,6 +50,13 @@
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
+              "name": "Special Assignment: Ours Once More!",
+              "url": "/quest=91796/special-assignment-ours-once-more"
+            },
+            {
+              "icon": "inv_misc_treasurechest05b",
+              "iconLabel": "Reward: Fabled Adventurer's Cache",
+              "iconUrl": "/item=264274/fabled-adventurers-cache",
               "name": "Special Assignment: The Grand Magister's Drink",
               "url": "/quest=92145/special-assignment-the-grand-magisters-drink"
             }
@@ -64,11 +71,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1798642808,
-              "name": "Eversong Woods",
-              "startingUt": 1798614000
-            },
             {
               "endingUt": 1798671608,
               "name": "Zul'Aman",
@@ -113,6 +115,11 @@
               "endingUt": 1798902008,
               "name": "Eversong Woods",
               "startingUt": 1798873200
+            },
+            {
+              "endingUt": 1798930808,
+              "name": "Harandar",
+              "startingUt": 1798902000
             }
           ],
           "icons": ""
@@ -191,29 +198,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798624800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1798623000
-            },
-            {
-              "endingUt": 1798626600,
+              "endingUt": 1798653600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1798624800
+              "startingUt": 1798651800
             },
             {
-              "endingUt": 1798628400,
+              "endingUt": 1798655400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1798626600
+              "startingUt": 1798653600
             },
             {
-              "endingUt": 1798630200,
+              "endingUt": 1798657200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798628400
+              "startingUt": 1798655400
             },
             {
-              "endingUt": 1798632000,
+              "endingUt": 1798659000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1798630200
+              "startingUt": 1798657200
+            },
+            {
+              "endingUt": 1798660800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1798659000
             }
           ],
           "icons": ""
@@ -254,34 +261,16 @@
         "content": {
           "lines": [
             {
-              "ending": "5 hr 23 min",
-              "endingShort": "5h",
-              "endingUt": 1798642800,
-              "icon": "inv_achievement_sanktumoflight",
-              "iconLabel": "Silvermoon City",
-              "iconUrl": "/zone=15969/silvermoon-city",
-              "name": "Silvermoon City: Collegiate Calamity",
-              "url": "/zone=16545/collegiate-calamity"
+              "ending": "21 hr 11 min",
+              "endingShort": "21h",
+              "endingUt": 1798729200,
+              "name": "Active"
             },
             {
-              "ending": "5 hr 23 min",
-              "endingShort": "5h",
-              "endingUt": 1798642800,
-              "icon": "inv_zone_voidstorm",
-              "iconLabel": "Voidstorm",
-              "iconUrl": "/zone=15458/voidstorm",
-              "name": "Voidstorm: Sunkiller Sanctum",
-              "url": "/zone=16592/sunkiller-sanctum"
-            },
-            {
-              "ending": "5 hr 23 min",
-              "endingShort": "5h",
-              "endingUt": 1798642800,
-              "icon": "inv_achievement_sanktumoflight",
-              "iconLabel": "Eversong Woods",
-              "iconUrl": "/zone=15968/eversong-woods",
-              "name": "Eversong Woods: The Shadow Enclave",
-              "url": "/zone=16594/the-shadow-enclave"
+              "ending": "21 hr 11 min",
+              "endingShort": "21h",
+              "endingUt": 1798729200,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -364,7 +353,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-30T09:36:47.126658+00:00"
+    "updated": "2026-12-30T17:49:01.149635+00:00"
   },
   "forever": {
     "events": [
