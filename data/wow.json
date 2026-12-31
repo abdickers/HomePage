@@ -17,16 +17,16 @@
               "url": "/affix=9/tyrannical"
             },
             {
-              "icon": "ability_toughness",
-              "name": "Fortified",
-              "side": "both",
-              "url": "/affix=10/fortified"
-            },
-            {
               "icon": "inv_cosmicvoid_nova",
               "name": "Xal'atath's Bargain: Pulsar",
               "side": "both",
               "url": "/affix=162/xalataths-bargain-pulsar"
+            },
+            {
+              "icon": "ability_toughness",
+              "name": "Fortified",
+              "side": "both",
+              "url": "/affix=10/fortified"
             },
             {
               "icon": "ability_racial_chillofnight",
@@ -79,16 +79,6 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798700408,
-              "name": "Eversong Woods",
-              "startingUt": 1798671600
-            },
-            {
-              "endingUt": 1798729208,
-              "name": "Harandar",
-              "startingUt": 1798700400
-            },
-            {
               "endingUt": 1798758008,
               "name": "Zul'Aman",
               "startingUt": 1798729200
@@ -127,6 +117,16 @@
               "endingUt": 1798959608,
               "name": "Eversong Woods",
               "startingUt": 1798930800
+            },
+            {
+              "endingUt": 1798988408,
+              "name": "Zul'Aman",
+              "startingUt": 1798959600
+            },
+            {
+              "endingUt": 1799017208,
+              "name": "Eversong Woods",
+              "startingUt": 1798988400
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798700400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1798698600
-            },
-            {
-              "endingUt": 1798702200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798700400
-            },
-            {
-              "endingUt": 1798704000,
+              "endingUt": 1798731000,
               "name": "The Malformed Leviathan",
-              "startingUt": 1798702200
+              "startingUt": 1798729200
             },
             {
-              "endingUt": 1798705800,
+              "endingUt": 1798732800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1798704000
+              "startingUt": 1798731000
             },
             {
-              "endingUt": 1798707600,
+              "endingUt": 1798734600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1798705800
+              "startingUt": 1798732800
+            },
+            {
+              "endingUt": 1798736400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1798734600
+            },
+            {
+              "endingUt": 1798738200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1798736400
             }
           ],
           "icons": ""
@@ -268,24 +268,16 @@
         "content": {
           "lines": [
             {
-              "ending": "8 hr 4 min",
-              "endingShort": "8h",
-              "endingUt": 1798729200,
-              "icon": "inv_zone_voidstorm",
-              "iconLabel": "Voidstorm",
-              "iconUrl": "/zone=15458/voidstorm",
-              "name": "Voidstorm: Shadowguard Point",
-              "url": "/zone=16549/shadowguard-point"
+              "ending": "23 hr 30 min",
+              "endingShort": "23h",
+              "endingUt": 1798815600,
+              "name": "Active"
             },
             {
-              "ending": "8 hr 4 min",
-              "endingShort": "8h",
-              "endingUt": 1798729200,
-              "icon": "inv_achievement_zone_zulaman1",
-              "iconLabel": "Zul'Aman",
-              "iconUrl": "/zone=15947/zulaman",
-              "name": "Zul'Aman: Atal'Aman",
-              "url": "/zone=16556/atalaman"
+              "ending": "23 hr 30 min",
+              "endingShort": "23h",
+              "endingUt": 1798815600,
+              "name": "Active"
             }
           ],
           "icons": ""
@@ -368,7 +360,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-31T06:55:17.806625+00:00"
+    "updated": "2026-12-31T15:29:51.700499+00:00"
   },
   "forever": {
     "events": [
