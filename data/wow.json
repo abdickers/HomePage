@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798731000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1798729200
-            },
-            {
-              "endingUt": 1798732800,
-              "name": "The Broodmother's Nest",
-              "startingUt": 1798731000
-            },
-            {
-              "endingUt": 1798734600,
-              "name": "The Looming Mutagenitor",
-              "startingUt": 1798732800
-            },
-            {
-              "endingUt": 1798736400,
+              "endingUt": 1798754400,
               "name": "Mlurkkr Massacre",
-              "startingUt": 1798734600
+              "startingUt": 1798752600
             },
             {
-              "endingUt": 1798738200,
+              "endingUt": 1798756200,
               "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798736400
+              "startingUt": 1798754400
+            },
+            {
+              "endingUt": 1798758000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1798756200
+            },
+            {
+              "endingUt": 1798759800,
+              "name": "The Broodmother's Nest",
+              "startingUt": 1798758000
+            },
+            {
+              "endingUt": 1798761600,
+              "name": "The Looming Mutagenitor",
+              "startingUt": 1798759800
             }
           ],
           "icons": ""
@@ -268,14 +268,14 @@
         "content": {
           "lines": [
             {
-              "ending": "23 hr 30 min",
-              "endingShort": "23h",
+              "ending": "17 hr 1 min",
+              "endingShort": "17h",
               "endingUt": 1798815600,
               "name": "Active"
             },
             {
-              "ending": "23 hr 30 min",
-              "endingShort": "23h",
+              "ending": "17 hr 1 min",
+              "endingShort": "17h",
               "endingUt": 1798815600,
               "name": "Active"
             }
@@ -360,7 +360,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2026-12-31T15:29:51.700499+00:00"
+    "updated": "2026-12-31T21:59:02.050581+00:00"
   },
   "forever": {
     "events": [
