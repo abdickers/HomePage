@@ -101,3 +101,22 @@ body[data-command-realm] #wowPanel .alliance-right { right:0; background-image:u
 #wowPanel :is(.wow-character,.wow-forever-gear)[hidden] {
   display: none;
 }
+#wowPanel #wowForeverPortrait {
+  /* The official render has transparent padding around the full-body model. */
+  position: absolute;
+  top: -4%;
+  left: -43%;
+  width: 190%;
+  max-width: none;
+  height: auto;
+  filter: drop-shadow(0 14px 15px #0009);
+}
+#wowPanel .wow-forever-portrait {
+  overflow: hidden;
+}
+#wowPanel #wowForeverPortraitFallback {
+  position: absolute;
+  inset: 28% 22% auto;
+  color: #f1e7cb;
+  text-align: center;
+}
