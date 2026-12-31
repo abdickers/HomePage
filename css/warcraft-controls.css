@@ -83,3 +83,21 @@ body[data-command-realm] #wowPanel .alliance-right { right:0; background-image:u
   body[data-command-realm] #wowPanel .warcraft-section-border { --alliance-corner:84px; bottom:16px; }
   body[data-command-realm] #wowPanel :is(.wow-switch button,#wowRefresh,.wow-character-actions>a,#wowSource) { font-size:13px; padding-inline:16px; }
 }
+#wowPanel .wow-forever-character h4 {
+  margin: 20px 0 8px;
+}
+#wowPanel .wow-forever-gear:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(5rem,auto) minmax(0,1fr);
+  gap: 0 12px;
+  margin: 0 0 14px;
+}
+#wowPanel .wow-forever-gear :is(dt,dd) {
+  margin: 0;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+#wowPanel :is(.wow-character,.wow-forever-gear)[hidden] {
+  display: none;
+}
