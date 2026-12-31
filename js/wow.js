@@ -64,5 +64,12 @@ $('wowRefresh').addEventListener('click',()=>{
  if(edition==='forever')loadForeverGear();
 });
 $('frearPortrait').addEventListener('error',()=>{$('frearPortrait').hidden=true;$('wowPortraitFallback').hidden=false;});
+const foreverPortrait=$('wowForeverPortrait');
+const showForeverPortraitFallback=()=>{
+ foreverPortrait.hidden=true;
+ $('wowForeverPortraitFallback').hidden=false;
+};
+foreverPortrait.addEventListener('error',showForeverPortraitFallback);
+if(foreverPortrait.complete&&!foreverPortrait.naturalWidth)showForeverPortraitFallback();
 render();load();setInterval(render,30000);
 if(edition==='forever')loadForeverGear();
