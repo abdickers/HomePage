@@ -51,6 +51,24 @@ test('dashboard HTML, scripts, images, release metadata and every API require Ac
   assert.equal(calls,0);
 });
 
+test('Forever equipment reads its private snapshot only after Access verification',async()=>{
+  const path='/wow/forever-character';
+  const snapshot={updated:'2026-12-25T03:41:00Z',context:'Level 36 · Holy Paladin',gear:[{slot:'Main Hand',name:'Test mace'}]};
+  const reads=[];
+  const app=createPrivateWorker({verify});
+  const settings={...env,NEST_KV:{async get(key,type){reads.push([key,type]);return snapshot;}}};
+  const denied=await app.fetch(request(path),settings);
+  assert.equal(denied.status,403);
+  assert.deepEqual(reads,[]);
+  const proof=await token();
+  const allowed=await app.fetch(request(path,proof),settings);
+  assert.deepEqual(await allowed.json(),snapshot);
+  assert.match(allowed.headers.get('Cache-Control'),/private, no-store/);
+  assert.deepEqual(reads,[['wow:forever:character','json']]);
+  const missing=await app.fetch(request(path,proof),env);
+  assert.equal(missing.status,404);
+});
+
 test('private HTML has a fresh CSP nonce, no-store and anti-framing headers',async()=>{
   const seen=[];const app=createPrivateWorker({verify,rewrite(response,nonce){seen.push(nonce);return response;}});
   const settings={...env,ASSETS:{fetch:()=>new Response('<h1>Private app</h1>',{headers:{'Content-Type':'text/html','Cache-Control':'public,max-age=31536000'}})}};

@@ -53,6 +53,10 @@ export function createPrivateWorker({verify=verifySiteAccess,service=gateway,rew
         if(url.pathname==='/native/home')return privateHeaders(await nativeHome(request,env,identity,{createSession:createNativeNestSession}),{referrerPolicy:'same-origin'});
         if(url.pathname==='/__access/session'&&request.method==='GET')return privateHeaders(Response.json(identity));
         if(url.pathname==='/weather/current')return privateHeaders(await stationCurrent(request,env,{boundedJson}));
+        if(url.pathname==='/wow/forever-character'&&request.method==='GET'){
+          const snapshot=await env.NEST_KV?.get('wow:forever:character','json');
+          return privateHeaders(snapshot?Response.json(snapshot):Response.json({error:'Character gear is unavailable.'},{status:404}));
+        }
         if(url.pathname==='/'||url.pathname==='/HomePage')return privateHeaders(Response.redirect(url.origin+BASE_PATH,302));
         if(url.pathname.startsWith(BASE_PATH)) {
           if(!['GET','HEAD'].includes(request.method))return privateHeaders(new Response('Method not allowed',{status:405,headers:{Allow:'GET, HEAD'}}));
