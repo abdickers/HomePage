@@ -47,18 +47,18 @@
         "content": {
           "lines": [
             {
-              "icon": "inv_misc_treasurechest05b",
-              "iconLabel": "Reward: Fabled Adventurer's Cache",
-              "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: Ours Once More!",
-              "url": "/quest=91796/special-assignment-ours-once-more"
+              "icon": "8032875",
+              "iconLabel": "Reward: A Stack of Snacks",
+              "iconUrl": "/achievement=63633/a-stack-of-snacks",
+              "name": "Ki'clak Snack Attack",
+              "url": "/quest=94967/kiclak-snack-attack"
             },
             {
               "icon": "inv_misc_treasurechest05b",
               "iconLabel": "Reward: Fabled Adventurer's Cache",
               "iconUrl": "/item=264274/fabled-adventurers-cache",
-              "name": "Special Assignment: The Grand Magister's Drink",
-              "url": "/quest=92145/special-assignment-the-grand-magisters-drink"
+              "name": "Special Assignment: Ours Once More!",
+              "url": "/quest=91796/special-assignment-ours-once-more"
             },
             {
               "icon": "inv_misc_treasurechest05b",
@@ -78,11 +78,6 @@
       {
         "content": {
           "lines": [
-            {
-              "endingUt": 1798873208,
-              "name": "Harandar",
-              "startingUt": 1798844400
-            },
             {
               "endingUt": 1798902008,
               "name": "Eversong Woods",
@@ -127,6 +122,11 @@
               "endingUt": 1799132408,
               "name": "Harandar",
               "startingUt": 1799103600
+            },
+            {
+              "endingUt": 1799161208,
+              "name": "Zul'Aman",
+              "startingUt": 1799132400
             }
           ],
           "icons": ""
@@ -205,29 +205,29 @@
         "content": {
           "lines": [
             {
-              "endingUt": 1798853400,
-              "name": "Mlurkkr Massacre",
-              "startingUt": 1798851600
-            },
-            {
-              "endingUt": 1798855200,
-              "name": "Siege at the Whispering Marsh",
-              "startingUt": 1798853400
-            },
-            {
-              "endingUt": 1798857000,
-              "name": "The Malformed Leviathan",
-              "startingUt": 1798855200
-            },
-            {
-              "endingUt": 1798858800,
+              "endingUt": 1798876800,
               "name": "The Broodmother's Nest",
-              "startingUt": 1798857000
+              "startingUt": 1798875000
             },
             {
-              "endingUt": 1798860600,
+              "endingUt": 1798878600,
               "name": "The Looming Mutagenitor",
-              "startingUt": 1798858800
+              "startingUt": 1798876800
+            },
+            {
+              "endingUt": 1798880400,
+              "name": "Mlurkkr Massacre",
+              "startingUt": 1798878600
+            },
+            {
+              "endingUt": 1798882200,
+              "name": "Siege at the Whispering Marsh",
+              "startingUt": 1798880400
+            },
+            {
+              "endingUt": 1798884000,
+              "name": "The Malformed Leviathan",
+              "startingUt": 1798882200
             }
           ],
           "icons": ""
@@ -268,8 +268,18 @@
         "content": {
           "lines": [
             {
-              "ending": "13 hr 39 min",
-              "endingShort": "13h",
+              "ending": "7 hr 2 min",
+              "endingShort": "7h",
+              "endingUt": 1798902000,
+              "icon": "achievement_zone_isleofqueldanas",
+              "iconLabel": "Isle of Quel'Danas",
+              "iconUrl": "/zone=16182/isle-of-queldanas",
+              "name": "Isle of Quel'Danas: Parhelion Plaza",
+              "url": "/zone=16542/parhelion-plaza"
+            },
+            {
+              "ending": "7 hr 2 min",
+              "endingShort": "7h",
               "endingUt": 1798902000,
               "icon": "inv_achievement_zone_harandar",
               "iconLabel": "Harandar",
@@ -278,8 +288,8 @@
               "url": "/zone=16548/the-grudge-pit"
             },
             {
-              "ending": "13 hr 39 min",
-              "endingShort": "13h",
+              "ending": "7 hr 2 min",
+              "endingShort": "7h",
               "endingUt": 1798902000,
               "icon": "inv_achievement_sanktumoflight",
               "iconLabel": "Silvermoon City",
@@ -362,7 +372,7 @@
       }
     ],
     "source": "https://www.wowhead.com/today-in-wow",
-    "updated": "2027-01-02T01:20:49.472407+00:00"
+    "updated": "2027-01-02T07:57:16.503449+00:00"
   },
   "forever": {
     "events": [
